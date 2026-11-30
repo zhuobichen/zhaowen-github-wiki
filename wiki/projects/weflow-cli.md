@@ -2,12 +2,12 @@
 name: weflow-cli
 visibility: public
 language: Python
-stars: 184
-forks: 77
-last_push: 2026-11-22
+stars: 207
+forks: 86
+last_push: 2026-11-30
 category: 微信 / 数据采集
 archived: false
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # weflow-cli
@@ -18,9 +18,9 @@ updated: 2026-11-23
 | --- | --- |
 | 可见性 | 公开 |
 | 语言 | Python |
-| ⭐ Star | 184 |
-| 🍴 Fork | 77 |
-| 最近推送 | 2026-11-22 |
+| ⭐ Star | 207 |
+| 🍴 Fork | 86 |
+| 最近推送 | 2026-11-30 |
 | 话题 | ai, backup, chat-history, cli, export, knowledge-base, mcp, wechat, wechat-exporter, wechat4 |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-23
 
 ## 最近一次提交
 
-`706b5cf` 2026-11-22 — feat(key): 取密钥不再依赖"数据库打开事件"—— 内存扫描 + 按盐密钥表 ## 问题 4.x 取 key 走 Hook：注入 DLL 进 Weixin.exe，等一次数据库打开事件。微信 
+`fb538f9` 2026-11-30 — docs(exp): EXP-007 预检澄清对照实验——静默猜错 44.4%→0%，提示词约束不住 用户提出「找不到『师弟』时读聊天记录推测候选 + 开集出口 + 确认后接回」， 命名为「预检澄清」
 
 ## README 摘录
 
@@ -42,7 +42,7 @@ updated: 2026-11-23
 
 > 让聊天记录、公众号阅读和个人知识工作流回到你的本地电脑。
 
-**WeFlow CLI 把微信变成你的本地第二大脑。** 四件事，全部在本机完成——不登录你的账号，也不上传聊天内容：
+**weflow-cli 把微信变成你的本地第二大脑。** 四件事，全部在本机完成——不登录你的账号，也不上传聊天内容：
 
 | | 你能得到什么 | 从哪开始 |
 | 💬 **聊天记录** | 按人、按群、按时间查询与搜索；导出成能直接翻的 HTML（含图片、语音转写） | `weflow-cli export` |

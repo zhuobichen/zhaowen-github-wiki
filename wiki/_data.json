@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T08:30:45.329633+00:00",
+ "generated_at": "2026-11-30T09:21:13.550050+00:00",
  "owner": "zhuobichen",
  "count": 21,
  "repos": [
@@ -35,22 +35,22 @@
    "name": "AndroidApps",
    "full_name": "zhuobichen/AndroidApps",
    "visibility": "PUBLIC",
-   "description": "MapMate（小德地图）：把高德地图和 DeepSeek Agent 合成一个能陪你的骑行导航助手。Android / Java / Material3",
+   "description": "两个自用 Android App：途灵 TuLing（高德地图 + DeepSeek 骑行导航，内嵌专属 harness）与 卷灵 JuanLing（拍试卷 → 本机 DSH 解析 → 答案回传手机）。Java · Material3",
    "category": "工具 / CLI",
    "language": "Java",
    "stars": 1,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-23T05:50:10Z",
+   "pushed_at": "2026-11-30T05:38:35Z",
    "created_at": "2026-10-25T12:49:13Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/AndroidApps",
    "last_commit": {
-    "sha": "6e294d5",
-    "message": "卷灵 v4.5: 按「原生精修（Things 3 式）」重做界面——纯白底、圆形勾选框、缩进发丝线、浮起卡、蓝只给勾选/链接/加号",
-    "date": "2026-11-23"
+    "sha": "0c02148",
+    "message": "MapMate v0.3: 按「户外地形工具 Topo Outdoor」重做界面——羊皮纸米底+等高线棕、Barlow Condensed 大读数、橙红轨迹、海拔剖面图、难度色标",
+    "date": "2026-11-30"
    },
    "page": "projects/AndroidApps.md"
   },
@@ -318,10 +318,10 @@
    "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）",
    "category": "微信 / 数据采集",
    "language": "Python",
-   "stars": 184,
-   "forks": 77,
+   "stars": 207,
+   "forks": 86,
    "archived": false,
-   "pushed_at": "2026-11-22T13:52:29Z",
+   "pushed_at": "2026-11-30T07:50:45Z",
    "created_at": "2026-05-12T02:14:39Z",
    "topics": [
     "ai",
@@ -339,9 +339,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/weflow-cli",
    "last_commit": {
-    "sha": "706b5cf",
-    "message": "feat(key): 取密钥不再依赖\"数据库打开事件\"—— 内存扫描 + 按盐密钥表 ## 问题 4.x 取 key 走 Hook：注入 DLL 进 Weixin.exe，等一次数据库打开事件。微信 ",
-    "date": "2026-11-22"
+    "sha": "fb538f9",
+    "message": "docs(exp): EXP-007 预检澄清对照实验——静默猜错 44.4%→0%，提示词约束不住 用户提出「找不到『师弟』时读聊天记录推测候选 + 开集出口 + 确认后接回」， 命名为「预检澄清」",
+    "date": "2026-11-30"
    },
    "page": "projects/weflow-cli.md"
   },
@@ -420,11 +420,11 @@
    "visibility": "PUBLIC",
    "description": "DSH 工具集：多 Agent 团队编排插件 @zhuobichen/dsh-team + Claude Code 风格 TUI (dsh-cc-tui) + 终端客户端 (dsh-term)",
    "category": "AI / Agent / 插件",
-   "language": "TypeScript",
+   "language": "JavaScript",
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-23T05:46:57Z",
+   "pushed_at": "2026-11-30T05:48:29Z",
    "created_at": "2026-10-18T10:01:25Z",
    "topics": [
     "cordis",
@@ -439,9 +439,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-dsh",
    "last_commit": {
-    "sha": "7edc27e",
-    "message": "feat(design-workbench): 加「漫画」层（23 种）＋ 筛选芯片按层整理 - 新增第五层「漫画」：动漫 / 漫画 / 动画的视觉语言，23 条 来源是 code-to-film 下",
-    "date": "2026-11-23"
+    "sha": "1b003a5",
+    "message": "fix(design-workbench): 详情弹层引用框展开，不再内部小窗滚动 用户：最底部引用框太小，虽能滑动但看不见里面字；面板整体能上下滑。 .dw-pre 原来 max-height:30",
+    "date": "2026-11-30"
    },
    "page": "projects/zhaowen-dsh.md"
   },
@@ -484,10 +484,10 @@
    "description": "个人自用的 MCP 服务集合（15 个）：中文平台数据（小红书 / B站 / 热榜）、智能体会话检索、代码审阅、SSH 文件管理、识图生图生视频、API 用量监测等，供 Claude Code 等 MCP 客户端调用",
    "category": "AI / Agent / 插件",
    "language": "TypeScript",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-20T16:48:37Z",
+   "pushed_at": "2026-11-27T14:04:51Z",
    "created_at": "2026-08-15T08:39:02Z",
    "topics": [
     "claude-code",
@@ -500,9 +500,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-mcp",
    "last_commit": {
-    "sha": "f3a37ef",
-    "message": "feat(minimax-image-mcp): 补上图生图（1–16 张参考图），并修掉把错误吞成 [object Object] 之前这个 MCP 只会纯文生图——请求体里根本没有参考图字段。查了",
-    "date": "2026-11-20"
+    "sha": "ebcc1e3",
+    "message": "chore(license): 全仓 MIT，补齐子包 license 字段与第三方归属 - 根 LICENSE（MIT）原本就有；README 追加「许可证」小节说明范围 - 16 个子包的 pac",
+    "date": "2026-11-24"
    },
    "page": "projects/zhaowen-mcp.md"
   },
@@ -516,16 +516,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-12T07:06:37Z",
+   "pushed_at": "2026-11-30T07:42:18Z",
    "created_at": "2026-11-10T03:29:25Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-otherplugins",
    "last_commit": {
-    "sha": "34873c4",
-    "message": "feat(litmap): 布局填满画布、地理悬停列文献、新增分析标签页 引用网络与语义地图： 两处都用 s = Math.min(sx,sy) 等比缩放。画布 1414x690（约 2:1）而布局是",
-    "date": "2026-11-12"
+    "sha": "2f0cee2",
+    "message": "feat(zotero-theme): 增加一键安装脚本，封装 prefs.js 覆盖坑",
+    "date": "2026-11-30"
    },
    "page": "projects/zhaowen-otherplugins.md"
   },
@@ -539,16 +539,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-22T08:19:28Z",
+   "pushed_at": "2026-11-30T06:45:04Z",
    "created_at": "2026-08-26T15:40:12Z",
    "topics": [],
-   "license": null,
+   "license": "MIT",
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-skill",
    "last_commit": {
-    "sha": "6a315ec",
-    "message": "second-screen-display: locate remote window by process (not title), restore minimized display window",
-    "date": "2026-11-22"
+    "sha": "4d8c920",
+    "message": "feat(skill): add vpn-connectivity-diagnosis and sync indexes",
+    "date": "2026-11-30"
    },
    "page": "projects/zhaowen-skill.md"
   },
@@ -562,16 +562,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-23T03:23:20Z",
+   "pushed_at": "2026-11-30T04:59:52Z",
    "created_at": "2026-08-15T17:25:44Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhuobichen",
    "last_commit": {
-    "sha": "54d7d45",
+    "sha": "060d5ff",
     "message": "generated 3D contribution profile",
-    "date": "2026-11-23"
+    "date": "2026-11-30"
    },
    "page": "projects/zhuobichen.md"
   }

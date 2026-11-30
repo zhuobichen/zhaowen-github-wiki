@@ -2,12 +2,12 @@
 name: zhaowen-mcp
 visibility: public
 language: TypeScript
-stars: 0
+stars: 1
 forks: 0
-last_push: 2026-11-20
+last_push: 2026-11-27
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # zhaowen-mcp
@@ -18,9 +18,9 @@ updated: 2026-11-23
 | --- | --- |
 | 可见性 | 公开 |
 | 语言 | TypeScript |
-| ⭐ Star | 0 |
+| ⭐ Star | 1 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-20 |
+| 最近推送 | 2026-11-27 |
 | 话题 | claude-code, image-generation, mcp, model-context-protocol, video-generation |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-23
 
 ## 最近一次提交
 
-`f3a37ef` 2026-11-20 — feat(minimax-image-mcp): 补上图生图（1–16 张参考图），并修掉把错误吞成 [object Object] 之前这个 MCP 只会纯文生图——请求体里根本没有参考图字段。查了
+`ebcc1e3` 2026-11-24 — chore(license): 全仓 MIT，补齐子包 license 字段与第三方归属 - 根 LICENSE（MIT）原本就有；README 追加「许可证」小节说明范围 - 16 个子包的 pac
 
 ## README 摘录
 

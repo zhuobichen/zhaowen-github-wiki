@@ -1,13 +1,13 @@
 ---
 name: zhaowen-dsh
 visibility: public
-language: TypeScript
+language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-11-23
+last_push: 2026-11-30
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # zhaowen-dsh
@@ -17,10 +17,10 @@ updated: 2026-11-23
 | 项 | 值 |
 | --- | --- |
 | 可见性 | 公开 |
-| 语言 | TypeScript |
+| 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-23 |
+| 最近推送 | 2026-11-30 |
 | 话题 | cordis, deepseek-harness, dsh, dsh-plugin, multi-agent, terminal, tui |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-23
 
 ## 最近一次提交
 
-`7edc27e` 2026-11-23 — feat(design-workbench): 加「漫画」层（23 种）＋ 筛选芯片按层整理 - 新增第五层「漫画」：动漫 / 漫画 / 动画的视觉语言，23 条 来源是 code-to-film 下
+`1b003a5` 2026-11-30 — fix(design-workbench): 详情弹层引用框展开，不再内部小窗滚动 用户：最底部引用框太小，虽能滑动但看不见里面字；面板整体能上下滑。 .dw-pre 原来 max-height:30
 
 ## README 摘录
 

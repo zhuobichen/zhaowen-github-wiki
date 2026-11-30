@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-11-12
+last_push: 2026-11-30
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-16
+updated: 2026-11-30
 ---
 
 # zhaowen-otherplugins
@@ -20,7 +20,7 @@ updated: 2026-11-16
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-12 |
+| 最近推送 | 2026-11-30 |
 | 话题 | — |
 | License | — |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-16
 
 ## 最近一次提交
 
-`34873c4` 2026-11-12 — feat(litmap): 布局填满画布、地理悬停列文献、新增分析标签页 引用网络与语义地图： 两处都用 s = Math.min(sx,sy) 等比缩放。画布 1414x690（约 2:1）而布局是
+`2f0cee2` 2026-11-30 — feat(zotero-theme): 增加一键安装脚本，封装 prefs.js 覆盖坑
 
 ## README 摘录
 

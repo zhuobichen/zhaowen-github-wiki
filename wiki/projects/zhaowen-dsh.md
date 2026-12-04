@@ -4,10 +4,10 @@ visibility: public
 language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-11-30
+last_push: 2026-12-04
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-30
+updated: 2026-12-04
 ---
 
 # zhaowen-dsh
@@ -20,7 +20,7 @@ updated: 2026-11-30
 | 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-30 |
+| 最近推送 | 2026-12-04 |
 | 话题 | cordis, deepseek-harness, dsh, dsh-plugin, multi-agent, terminal, tui |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-30
 
 ## 最近一次提交
 
-`1b003a5` 2026-11-30 — fix(design-workbench): 详情弹层引用框展开，不再内部小窗滚动 用户：最底部引用框太小，虽能滑动但看不见里面字；面板整体能上下滑。 .dw-pre 原来 max-height:30
+`36fb3ab` 2026-12-04 — chore(skills): ppt-deck / project-workbench 收进仓库 - 两个技能从 $DSH_HOME/skills 搬进 skills/（与 packages/ 并列）
 
 ## README 摘录
 

@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-11-30
+last_push: 2026-12-04
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-30
+updated: 2026-12-04
 ---
 
 # zhaowen-skill
@@ -20,7 +20,7 @@ updated: 2026-11-30
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-30 |
+| 最近推送 | 2026-12-04 |
 | 话题 | — |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-30
 
 ## 最近一次提交
 
-`4d8c920` 2026-11-30 — feat(skill): add vpn-connectivity-diagnosis and sync indexes
+`cf2f3cc` 2026-12-04 — feat(mathmodeling-audit): 新增数学建模交付审计 skill 交稿前回答一个问题：**论文里的每个数，凭什么是对的。** 不是"再读一遍"，是逐项对着独立权威来源核对。读完一遍
 
 ## README 摘录
 

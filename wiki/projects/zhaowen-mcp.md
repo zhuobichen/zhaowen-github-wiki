@@ -4,10 +4,10 @@ visibility: public
 language: TypeScript
 stars: 1
 forks: 0
-last_push: 2026-11-27
+last_push: 2026-12-04
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-30
+updated: 2026-12-04
 ---
 
 # zhaowen-mcp
@@ -20,7 +20,7 @@ updated: 2026-11-30
 | 语言 | TypeScript |
 | ⭐ Star | 1 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-27 |
+| 最近推送 | 2026-12-04 |
 | 话题 | claude-code, image-generation, mcp, model-context-protocol, video-generation |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-30
 
 ## 最近一次提交
 
-`ebcc1e3` 2026-11-24 — chore(license): 全仓 MIT，补齐子包 license 字段与第三方归属 - 根 LICENSE（MIT）原本就有；README 追加「许可证」小节说明范围 - 16 个子包的 pac
+`fa576ad` 2026-12-04 — feat(mathmodeling-audit): 新增数学建模交付审计 MCP（20 工具） 从 MathModeling-Agent 重构而来：删掉多 Agent 编排层（约 7800 行）， 只
 
 ## README 摘录
 

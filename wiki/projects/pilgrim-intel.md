@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-11-05
+last_push: 2026-12-04
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-11
+updated: 2026-12-04
 ---
 
 # pilgrim-intel
@@ -20,7 +20,7 @@ updated: 2026-11-11
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-05 |
+| 最近推送 | 2026-12-04 |
 | 话题 | ai-summary, information-aggregation, intelligence, mcp, rss |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-11
 
 ## 最近一次提交
 
-`41f4e1e` 2026-11-05 — fix: 默认仅监听本机；CORS 改白名单；去重计数改用游标 rowcount - server.py: --host 默认 127.0.0.1（对外绑定会告警），CORS 只回显白名单来源 - s
+`d68463b` 2026-12-04 — feat(digest): 正文支持重点高亮与下划线标记 - _inline_md 支持 ==高亮== → <mark>、<u>下划线</u> - 未标记的段落自动兜底：带单位的关键数字（%/亿/万/
 
 ## README 摘录
 

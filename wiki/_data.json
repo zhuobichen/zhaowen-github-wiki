@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T09:21:13.550050+00:00",
+ "generated_at": "2026-12-04T15:53:10.784671+00:00",
  "owner": "zhuobichen",
- "count": 21,
+ "count": 18,
  "repos": [
   {
    "name": "ai-job-command-center",
@@ -112,63 +112,6 @@
    "page": "projects/Ember.md"
   },
   {
-   "name": "guangdong-wrf-cmaq",
-   "full_name": "zhuobichen/guangdong-wrf-cmaq",
-   "visibility": "PUBLIC",
-   "description": "广东省 WRF-CMAQ 空气质量多尺度模拟与评估",
-   "category": "科研 / 环境",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-08-16T15:26:43Z",
-   "created_at": "2026-05-09T02:37:00Z",
-   "topics": [
-    "air-quality",
-    "atmospheric-modeling",
-    "guangdong",
-    "wrf-cmaq"
-   ],
-   "license": "MIT",
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/guangdong-wrf-cmaq",
-   "last_commit": {
-    "sha": "e6ab22d",
-    "message": "fix: 恢复被误删的 CLAUDE.md",
-    "date": "2026-08-16"
-   },
-   "page": "projects/guangdong-wrf-cmaq.md"
-  },
-  {
-   "name": "MathModeling-Agent",
-   "full_name": "zhuobichen/MathModeling-Agent",
-   "visibility": "PUBLIC",
-   "description": "数学建模竞赛数据分析题全流程自动化系统（多 Agent 流水线）",
-   "category": "AI / Agent / 插件",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-11-05T11:40:14Z",
-   "created_at": "2026-05-14T02:06:33Z",
-   "topics": [
-    "ai-agent",
-    "llm",
-    "math-modeling",
-    "multi-agent",
-    "python"
-   ],
-   "license": "MIT",
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/MathModeling-Agent",
-   "last_commit": {
-    "sha": "18b3f50",
-    "message": "chore: 清理死代码 - 删除 workflow.py 中未使用的 _run_modeler 方法（实际用 _run_modeler_with_feedback） - 删除 workflow.py",
-    "date": "2026-08-16"
-   },
-   "page": "projects/MathModeling-Agent.md"
-  },
-  {
    "name": "pilgrim-intel",
    "full_name": "zhuobichen/pilgrim-intel",
    "visibility": "PUBLIC",
@@ -178,7 +121,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-05T11:41:40Z",
+   "pushed_at": "2026-12-04T11:34:59Z",
    "created_at": "2026-06-30T04:01:00Z",
    "topics": [
     "ai-summary",
@@ -191,9 +134,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/pilgrim-intel",
    "last_commit": {
-    "sha": "41f4e1e",
-    "message": "fix: 默认仅监听本机；CORS 改白名单；去重计数改用游标 rowcount - server.py: --host 默认 127.0.0.1（对外绑定会告警），CORS 只回显白名单来源 - s",
-    "date": "2026-11-05"
+    "sha": "d68463b",
+    "message": "feat(digest): 正文支持重点高亮与下划线标记 - _inline_md 支持 ==高亮== → <mark>、<u>下划线</u> - 未标记的段落自动兜底：带单位的关键数字（%/亿/万/",
+    "date": "2026-12-04"
    },
    "page": "projects/pilgrim-intel.md"
   },
@@ -224,35 +167,6 @@
     "date": "2026-11-05"
    },
    "page": "projects/PM25-Fusion-AutoResearch.md"
-  },
-  {
-   "name": "PPT_Control",
-   "full_name": "zhuobichen/PPT_Control",
-   "visibility": "PUBLIC",
-   "description": "基于 Markdown 模板与提示词的 PPT 自动化组装工作台",
-   "category": "工具 / CLI",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-11-05T11:42:27Z",
-   "created_at": "2026-06-23T08:36:55Z",
-   "topics": [
-    "ai",
-    "automation",
-    "markdown",
-    "ppt",
-    "prompt-engineering"
-   ],
-   "license": "MIT",
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/PPT_Control",
-   "last_commit": {
-    "sha": "bd5c936",
-    "message": "fix(security): 生成代码执行前静态审查 + 禁网禁子进程沙箱 - 执行前扫描外部进程/网络/动态执行/越界文件操作，命中需 PPT_ASSEMBLE_FORCE=1 - 子进程注入守卫：",
-    "date": "2026-11-05"
-   },
-   "page": "projects/PPT_Control.md"
   },
   {
    "name": "qchat-cli",
@@ -318,10 +232,10 @@
    "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）",
    "category": "微信 / 数据采集",
    "language": "Python",
-   "stars": 207,
-   "forks": 86,
+   "stars": 217,
+   "forks": 90,
    "archived": false,
-   "pushed_at": "2026-11-30T07:50:45Z",
+   "pushed_at": "2026-12-04T12:50:39Z",
    "created_at": "2026-05-12T02:14:39Z",
    "topics": [
     "ai",
@@ -339,11 +253,34 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/weflow-cli",
    "last_commit": {
-    "sha": "fb538f9",
-    "message": "docs(exp): EXP-007 预检澄清对照实验——静默猜错 44.4%→0%，提示词约束不住 用户提出「找不到『师弟』时读聊天记录推测候选 + 开集出口 + 确认后接回」， 命名为「预检澄清」",
-    "date": "2026-11-30"
+    "sha": "96faacd",
+    "message": "chore(release): 1.26.1 —— 引用回复正文不被截断 + search_chats 索引按需自建 两个 P0 issue 的修复一起发： - **#22**：引用回复（`appty",
+    "date": "2026-12-04"
    },
    "page": "projects/weflow-cli.md"
+  },
+  {
+   "name": "zhaowen-agent",
+   "full_name": "zhuobichen/zhaowen-agent",
+   "visibility": "PUBLIC",
+   "description": "",
+   "category": "AI / Agent / 插件",
+   "language": "JavaScript",
+   "stars": 0,
+   "forks": 0,
+   "archived": false,
+   "pushed_at": "2026-12-04T11:29:28Z",
+   "created_at": "2026-12-04T11:23:38Z",
+   "topics": [],
+   "license": null,
+   "homepage": null,
+   "url": "https://github.com/zhuobichen/zhaowen-agent",
+   "last_commit": {
+    "sha": "61411d6",
+    "message": "初始化：上下文管理经验 + tencent-docs 索引服务 - context-engineering/：一个会话的 prompt 到底被谁吃掉（工具 schema 96.7%）， 怎么量到 to",
+    "date": "2026-12-04"
+   },
+   "page": "projects/zhaowen-agent.md"
   },
   {
    "name": "zhaowen-claudemod",
@@ -424,7 +361,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-30T05:48:29Z",
+   "pushed_at": "2026-12-04T11:05:55Z",
    "created_at": "2026-10-18T10:01:25Z",
    "topics": [
     "cordis",
@@ -439,9 +376,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-dsh",
    "last_commit": {
-    "sha": "1b003a5",
-    "message": "fix(design-workbench): 详情弹层引用框展开，不再内部小窗滚动 用户：最底部引用框太小，虽能滑动但看不见里面字；面板整体能上下滑。 .dw-pre 原来 max-height:30",
-    "date": "2026-11-30"
+    "sha": "36fb3ab",
+    "message": "chore(skills): ppt-deck / project-workbench 收进仓库 - 两个技能从 $DSH_HOME/skills 搬进 skills/（与 packages/ 并列）",
+    "date": "2026-12-04"
    },
    "page": "projects/zhaowen-dsh.md"
   },
@@ -487,7 +424,7 @@
    "stars": 1,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-27T14:04:51Z",
+   "pushed_at": "2026-12-04T15:12:36Z",
    "created_at": "2026-08-15T08:39:02Z",
    "topics": [
     "claude-code",
@@ -500,9 +437,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-mcp",
    "last_commit": {
-    "sha": "ebcc1e3",
-    "message": "chore(license): 全仓 MIT，补齐子包 license 字段与第三方归属 - 根 LICENSE（MIT）原本就有；README 追加「许可证」小节说明范围 - 16 个子包的 pac",
-    "date": "2026-11-24"
+    "sha": "fa576ad",
+    "message": "feat(mathmodeling-audit): 新增数学建模交付审计 MCP（20 工具） 从 MathModeling-Agent 重构而来：删掉多 Agent 编排层（约 7800 行）， 只",
+    "date": "2026-12-04"
    },
    "page": "projects/zhaowen-mcp.md"
   },
@@ -539,41 +476,18 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-11-30T06:45:04Z",
+   "pushed_at": "2026-12-04T15:12:44Z",
    "created_at": "2026-08-26T15:40:12Z",
    "topics": [],
    "license": "MIT",
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-skill",
    "last_commit": {
-    "sha": "4d8c920",
-    "message": "feat(skill): add vpn-connectivity-diagnosis and sync indexes",
-    "date": "2026-11-30"
+    "sha": "cf2f3cc",
+    "message": "feat(mathmodeling-audit): 新增数学建模交付审计 skill 交稿前回答一个问题：**论文里的每个数，凭什么是对的。** 不是\"再读一遍\"，是逐项对着独立权威来源核对。读完一遍",
+    "date": "2026-12-04"
    },
    "page": "projects/zhaowen-skill.md"
-  },
-  {
-   "name": "zhuobichen",
-   "full_name": "zhuobichen/zhuobichen",
-   "visibility": "PUBLIC",
-   "description": "👋 My GitHub profile",
-   "category": "工具 / CLI",
-   "language": "JavaScript",
-   "stars": 0,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-11-30T04:59:52Z",
-   "created_at": "2026-08-15T17:25:44Z",
-   "topics": [],
-   "license": null,
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/zhuobichen",
-   "last_commit": {
-    "sha": "060d5ff",
-    "message": "generated 3D contribution profile",
-    "date": "2026-11-30"
-   },
-   "page": "projects/zhuobichen.md"
   }
  ]
 }

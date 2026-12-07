@@ -7,7 +7,7 @@ forks: 0
 last_push: 2026-12-04
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # pilgrim-intel
@@ -28,7 +28,7 @@ updated: 2026-12-04
 
 ## 最近一次提交
 
-`d68463b` 2026-12-04 — feat(digest): 正文支持重点高亮与下划线标记 - _inline_md 支持 ==高亮== → <mark>、<u>下划线</u> - 未标记的段落自动兜底：带单位的关键数字（%/亿/万/
+`8187deb` 2026-12-04 — feat(community): 把 GameHub 剩余客户端收成社区搜索小工具 - 新增 pilgrim/community.py：小黑盒 / B站 / TapTap / NGA 跨平台关键词查询
 
 ## README 摘录
 
@@ -60,17 +60,16 @@ python run.py search "AI 新闻"
 查看统计
 python run.py stats
 
+按关键词跨平台查游戏社区讨论（小黑盒 / B站 / TapTap / NGA）
+python run.py community "GTA6"
+
 启动 MCP + 反馈服务器
 python run.py serve
 
-🌐 MCP Server
+社区搜索工具
 
-启动服务器后访问 `http://localhost:9876/mcp`，提供 5 个工具：
-
-| 工具 | 功能 |
-| `pilgrim_search_news` | 全文搜索已收录内容 |
-| `pilgrim_get_digest` | 获取指定日期日报 |
-| `pilgrim_l…
+`pilgrim/community.py` 是从已归档的 GameHub 仓库并过来的多平台客户端，裁成无依赖单文件
+（只用 httpx，不依赖 FastAP…
 
 ## 备注（人工）
 

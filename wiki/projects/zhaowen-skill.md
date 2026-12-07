@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-12-04
+last_push: 2026-12-06
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # zhaowen-skill
@@ -20,7 +20,7 @@ updated: 2026-12-04
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-04 |
+| 最近推送 | 2026-12-06 |
 | 话题 | — |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-04
 
 ## 最近一次提交
 
-`cf2f3cc` 2026-12-04 — feat(mathmodeling-audit): 新增数学建模交付审计 skill 交稿前回答一个问题：**论文里的每个数，凭什么是对的。** 不是"再读一遍"，是逐项对着独立权威来源核对。读完一遍
+`2ebc513` 2026-12-06 — revert: 误推到本仓库的事故文档（应属于 zhaowen-dsh）
 
 ## README 摘录
 

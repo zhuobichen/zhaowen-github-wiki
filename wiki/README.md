@@ -1,6 +1,6 @@
 # GitHub 项目 Wiki
 
-> 自动生成，每周刷新。最后更新：2026-12-04 15:52 UTC
+> 自动生成，每周刷新。最后更新：2026-12-07 09:19 UTC
 > 生成脚本：`scripts/build_wiki.py`｜机器可读数据：`_data.json`
 
 ## 总览
@@ -10,8 +10,8 @@
 | 仓库总数 | 18 |
 | 公开 / 私有 | 18 / 0 |
 | 归档 | 0 |
-| 总 Star | 221 |
-| 总 Fork | 90 |
+| 总 Star | 230 |
+| 总 Fork | 92 |
 
 ## 怎么搜
 
@@ -28,24 +28,24 @@ grep -l "visibility: private" wiki/projects/*.md
 
 | 项目 | 分类 | 可见 | 语言 | ⭐ | 🍴 | 最近推送 | 一句话 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [weflow-cli](projects/weflow-cli.md) | 微信 / 数据采集 | 公开 | Python | 217 | 90 | 2026-12-04 | 本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容） |
+| [weflow-cli](projects/weflow-cli.md) | 微信 / 数据采集 | 公开 | Python | 227 | 92 | 2026-12-07 | 本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容） |
 | [AndroidApps](projects/AndroidApps.md) | 工具 / CLI | 公开 | Java | 1 | 0 | 2026-11-30 | 两个自用 Android App：途灵 TuLing（高德地图 + DeepSe… |
 | [qchat-cli](projects/qchat-cli.md) | 微信 / 数据采集 | 公开 | TypeScript | 1 | 0 | 2026-11-16 | QQ 聊天记录导出 / 消息监听 / 群管理 / QQ 空间自动化的命令行工具；… |
-| [server_manager](projects/server_manager.md) | 工具 / CLI | 公开 | JavaScript | 1 | 0 | 2026-09-02 | （无描述） |
-| [zhaowen-mcp](projects/zhaowen-mcp.md) | AI / Agent / 插件 | 公开 | TypeScript | 1 | 0 | 2026-12-04 | 个人自用的 MCP 服务集合（15 个）：中文平台数据（小红书 / B站 / 热… |
+| [zhaowen-mcp](projects/zhaowen-mcp.md) | AI / Agent / 插件 | 公开 | TypeScript | 1 | 0 | 2026-12-05 | 个人自用的 MCP 服务集合（15 个）：中文平台数据（小红书 / B站 / 热… |
 | [ai-job-command-center](projects/ai-job-command-center.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-09-29 | AI 驱动的本地求职助手（面向中国招聘市场） |
 | [digital-humanities-narrative](projects/digital-humanities-narrative.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-11-11 | 数字人文叙事 AI 分析引擎：人物关系网络与叙事生成（CLI + Web） |
 | [Ember](projects/Ember.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-11-05 | 从聊天记录中用 AI 生成人生纪念碑的数字悼亡工具 |
 | [pilgrim-intel](projects/pilgrim-intel.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-12-04 | 统一 AI 情报聚合系统：多信源抓取、AI 摘要与 MCP 可查询 |
 | [PM25-Fusion-AutoResearch](projects/PM25-Fusion-AutoResearch.md) | 科研 / 环境 | 公开 | Python | 0 | 0 | 2026-11-05 | PM2.5 监测-模型数据融合自动研究框架（VNA/eVNA/aVNA/Down… |
-| [zhaowen-agent](projects/zhaowen-agent.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-12-04 | （无描述） |
+| [zhaowen-agent](projects/zhaowen-agent.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-12-07 | （无描述） |
 | [zhaowen-claudemod](projects/zhaowen-claudemod.md) | AI / Agent / 插件 | 公开 | TypeScript | 0 | 0 | 2026-10-20 | 我自用的 Claude Code mod 合集（function hooks）：… |
 | [zhaowen-cli](projects/zhaowen-cli.md) | 工具 / CLI | 公开 | Python | 0 | 0 | 2026-10-23 | 个人自用 CLI 小工具集：OneNote 读取 / Windows 便签 / … |
 | [zhaowen-codexplugin](projects/zhaowen-codexplugin.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-10-20 | 朝闻的 Codex 插件市场：从 Claude Code 的 mod 移植过来的… |
-| [zhaowen-dsh](projects/zhaowen-dsh.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-12-04 | DSH 工具集：多 Agent 团队编排插件 @zhuobichen/dsh-t… |
-| [zhaowen-github-wiki](projects/zhaowen-github-wiki.md) | 阅读 / 知识库 | 公开 | Python | 0 | 0 | 2026-11-11 | 朝闻的 GitHub 项目索引导航：20 个公开项目，按分类 / 语言 / St… |
+| [zhaowen-dsh](projects/zhaowen-dsh.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-12-07 | DSH 工具集：多 Agent 团队编排插件 @zhuobichen/dsh-t… |
+| [zhaowen-github-wiki](projects/zhaowen-github-wiki.md) | 阅读 / 知识库 | 公开 | Python | 0 | 0 | 2026-11-11 | 朝闻的 GitHub 项目索引导航：公开项目按分类 / 语言 / Star 可检… |
 | [zhaowen-otherplugins](projects/zhaowen-otherplugins.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-11-30 | 其他 Zotero/工具类插件合集。目前包含 Collection Tags：在… |
-| [zhaowen-skill](projects/zhaowen-skill.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-12-04 | 可复用 Skill 集合（Claude Code / Agent Skill 格… |
+| [zhaowen-skill](projects/zhaowen-skill.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-12-06 | 可复用 Skill 集合（Claude Code / Agent Skill 格… |
+| [zhuobichen](projects/zhuobichen.md) | 工具 / CLI | 公开 | JavaScript | 0 | 0 | 2026-12-07 | 👋 My GitHub profile |
 
 ## 按分类
 
@@ -74,10 +74,10 @@ grep -l "visibility: private" wiki/projects/*.md
 
 ### 阅读 / 知识库（1）
 
-- [zhaowen-github-wiki](projects/zhaowen-github-wiki.md) — 朝闻的 GitHub 项目索引导航：20 个公开项目，按分类 / 语言 / Star 可检索，每周自动刷新
+- [zhaowen-github-wiki](projects/zhaowen-github-wiki.md) — 朝闻的 GitHub 项目索引导航：公开项目按分类 / 语言 / Star 可检索，每周自动刷新
 
 ### 工具 / CLI（3）
 
 - [AndroidApps](projects/AndroidApps.md) — 两个自用 Android App：途灵 TuLing（高德地图 + DeepSeek 骑行导航，内嵌专属 harness）与 卷灵 JuanLing（拍试卷 → 本机 DSH 解析 → 答案回传手机）。Java · Material3
-- [server_manager](projects/server_manager.md) — （无描述）
 - [zhaowen-cli](projects/zhaowen-cli.md) — 个人自用 CLI 小工具集：OneNote 读取 / Windows 便签 / 智能体对话管理，子目录独立可用，原仓库历史完整保留
+- [zhuobichen](projects/zhuobichen.md) — 👋 My GitHub profile

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:53:10.784671+00:00",
+ "generated_at": "2026-12-07T09:19:44.248109+00:00",
  "owner": "zhuobichen",
  "count": 18,
  "repos": [
@@ -121,7 +121,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-04T11:34:59Z",
+   "pushed_at": "2026-12-04T16:07:10Z",
    "created_at": "2026-06-30T04:01:00Z",
    "topics": [
     "ai-summary",
@@ -134,8 +134,8 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/pilgrim-intel",
    "last_commit": {
-    "sha": "d68463b",
-    "message": "feat(digest): 正文支持重点高亮与下划线标记 - _inline_md 支持 ==高亮== → <mark>、<u>下划线</u> - 未标记的段落自动兜底：带单位的关键数字（%/亿/万/",
+    "sha": "8187deb",
+    "message": "feat(community): 把 GameHub 剩余客户端收成社区搜索小工具 - 新增 pilgrim/community.py：小黑盒 / B站 / TapTap / NGA 跨平台关键词查询",
     "date": "2026-12-04"
    },
    "page": "projects/pilgrim-intel.md"
@@ -203,39 +203,16 @@
    "page": "projects/qchat-cli.md"
   },
   {
-   "name": "server_manager",
-   "full_name": "zhuobichen/server_manager",
-   "visibility": "PUBLIC",
-   "description": "",
-   "category": "工具 / CLI",
-   "language": "JavaScript",
-   "stars": 1,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-09-02T01:59:19Z",
-   "created_at": "2026-09-01T06:25:39Z",
-   "topics": [],
-   "license": "MIT",
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/server_manager",
-   "last_commit": {
-    "sha": "6404135",
-    "message": "feat: persist SSH connection status and require explicit retries",
-    "date": "2026-09-02"
-   },
-   "page": "projects/server_manager.md"
-  },
-  {
    "name": "weflow-cli",
    "full_name": "zhuobichen/weflow-cli",
    "visibility": "PUBLIC",
    "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）",
    "category": "微信 / 数据采集",
    "language": "Python",
-   "stars": 217,
-   "forks": 90,
+   "stars": 227,
+   "forks": 92,
    "archived": false,
-   "pushed_at": "2026-12-04T12:50:39Z",
+   "pushed_at": "2026-12-07T05:20:41Z",
    "created_at": "2026-05-12T02:14:39Z",
    "topics": [
     "ai",
@@ -253,9 +230,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/weflow-cli",
    "last_commit": {
-    "sha": "96faacd",
-    "message": "chore(release): 1.26.1 —— 引用回复正文不被截断 + search_chats 索引按需自建 两个 P0 issue 的修复一起发： - **#22**：引用回复（`appty",
-    "date": "2026-12-04"
+    "sha": "d22c360",
+    "message": "fix(messages): 引用消息里被引用的媒体不再显示成原始 XML（含 aeskey） - Python: nt_decrypt._quote_display —— <img/<videoms",
+    "date": "2026-12-07"
    },
    "page": "projects/weflow-cli.md"
   },
@@ -269,16 +246,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-04T11:29:28Z",
+   "pushed_at": "2026-12-07T07:49:03Z",
    "created_at": "2026-12-04T11:23:38Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-agent",
    "last_commit": {
-    "sha": "61411d6",
-    "message": "初始化：上下文管理经验 + tencent-docs 索引服务 - context-engineering/：一个会话的 prompt 到底被谁吃掉（工具 schema 96.7%）， 怎么量到 to",
-    "date": "2026-12-04"
+    "sha": "8722b48",
+    "message": "docs: 05 篇补第 4 个坑（晚注册工具让门禁静默失效）；03/README 更新为已落地形态 - 05：新增「工具晚于 agent/created 注册 → 门禁整批漏网」的定案。 MCP c",
+    "date": "2026-12-07"
    },
    "page": "projects/zhaowen-agent.md"
   },
@@ -361,7 +338,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-04T11:05:55Z",
+   "pushed_at": "2026-12-07T08:05:53Z",
    "created_at": "2026-10-18T10:01:25Z",
    "topics": [
     "cordis",
@@ -376,9 +353,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-dsh",
    "last_commit": {
-    "sha": "36fb3ab",
-    "message": "chore(skills): ppt-deck / project-workbench 收进仓库 - 两个技能从 $DSH_HOME/skills 搬进 skills/（与 packages/ 并列）",
-    "date": "2026-12-04"
+    "sha": "765d080",
+    "message": "fix(tencent-docs-index): package.json 去 BOM + 补 files[]，修 CI 红",
+    "date": "2026-12-07"
    },
    "page": "projects/zhaowen-dsh.md"
   },
@@ -386,7 +363,7 @@
    "name": "zhaowen-github-wiki",
    "full_name": "zhuobichen/zhaowen-github-wiki",
    "visibility": "PUBLIC",
-   "description": "朝闻的 GitHub 项目索引导航：20 个公开项目，按分类 / 语言 / Star 可检索，每周自动刷新",
+   "description": "朝闻的 GitHub 项目索引导航：公开项目按分类 / 语言 / Star 可检索，每周自动刷新",
    "category": "阅读 / 知识库",
    "language": "Python",
    "stars": 0,
@@ -424,7 +401,7 @@
    "stars": 1,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-04T15:12:36Z",
+   "pushed_at": "2026-12-05T06:57:16Z",
    "created_at": "2026-08-15T08:39:02Z",
    "topics": [
     "claude-code",
@@ -437,9 +414,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-mcp",
    "last_commit": {
-    "sha": "fa576ad",
-    "message": "feat(mathmodeling-audit): 新增数学建模交付审计 MCP（20 工具） 从 MathModeling-Agent 重构而来：删掉多 Agent 编排层（约 7800 行）， 只",
-    "date": "2026-12-04"
+    "sha": "6f77fdc",
+    "message": "chore(other-projects): 同名仓库改名 Other_Projects → Commissioned GitHub 上 zhuobichen/Other_Projects 已改为 z",
+    "date": "2026-12-05"
    },
    "page": "projects/zhaowen-mcp.md"
   },
@@ -476,18 +453,41 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-04T15:12:44Z",
+   "pushed_at": "2026-12-06T13:58:44Z",
    "created_at": "2026-08-26T15:40:12Z",
    "topics": [],
    "license": "MIT",
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-skill",
    "last_commit": {
-    "sha": "cf2f3cc",
-    "message": "feat(mathmodeling-audit): 新增数学建模交付审计 skill 交稿前回答一个问题：**论文里的每个数，凭什么是对的。** 不是\"再读一遍\"，是逐项对着独立权威来源核对。读完一遍",
-    "date": "2026-12-04"
+    "sha": "2ebc513",
+    "message": "revert: 误推到本仓库的事故文档（应属于 zhaowen-dsh）",
+    "date": "2026-12-06"
    },
    "page": "projects/zhaowen-skill.md"
+  },
+  {
+   "name": "zhuobichen",
+   "full_name": "zhuobichen/zhuobichen",
+   "visibility": "PUBLIC",
+   "description": "👋 My GitHub profile",
+   "category": "工具 / CLI",
+   "language": "JavaScript",
+   "stars": 0,
+   "forks": 0,
+   "archived": false,
+   "pushed_at": "2026-12-07T01:35:00Z",
+   "created_at": "2026-08-15T17:25:44Z",
+   "topics": [],
+   "license": null,
+   "homepage": null,
+   "url": "https://github.com/zhuobichen/zhuobichen",
+   "last_commit": {
+    "sha": "05dfe84",
+    "message": "generated 3D contribution profile",
+    "date": "2026-12-07"
+   },
+   "page": "projects/zhuobichen.md"
   }
  ]
 }

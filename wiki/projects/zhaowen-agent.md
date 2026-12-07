@@ -4,10 +4,10 @@ visibility: public
 language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-12-04
+last_push: 2026-12-07
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # zhaowen-agent
@@ -20,7 +20,7 @@ updated: 2026-12-04
 | 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-04 |
+| 最近推送 | 2026-12-07 |
 | 话题 | — |
 | License | — |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-04
 
 ## 最近一次提交
 
-`61411d6` 2026-12-04 — 初始化：上下文管理经验 + tencent-docs 索引服务 - context-engineering/：一个会话的 prompt 到底被谁吃掉（工具 schema 96.7%）， 怎么量到 to
+`8722b48` 2026-12-07 — docs: 05 篇补第 4 个坑（晚注册工具让门禁静默失效）；03/README 更新为已落地形态 - 05：新增「工具晚于 agent/created 注册 → 门禁整批漏网」的定案。 MCP c
 
 ## README 摘录
 
@@ -37,6 +37,14 @@ zhaowen-agent
 智能体控制经验的笔记本 —— 不是成型产品，是我在真机上把 Agent 跑起来时踩出来的东西：
 上下文怎么量、怎么砍，MCP 怎么按需挂，改了配置到底要不要重启，等等。
 另有一些练习性质的小工具、小服务，随手做完就放这里。
+
+这个库与 zhaowen-dsh 的界限
+
+存**方法**，不存**实现**。判据：**换到别的项目还成立 → 放这里；必须引用某个仓库的文件名/行号/提交 → 放 zhaowen-dsh。**
+
+- 这里：`context-engineering/`（怎么量上下文、杠杆、按需 MCP、事件自激的稳态指纹与审查清单）
+- 那边：插件代码、与实现绑定的规范、事故的**证据与复现**
+- 同一件事两边都写时：事实在 dsh，规则在这里，互相链接，**不复制正文**
 
 目录
 
@@ -48,14 +56,7 @@ zhaowen-agent
 
 一个 DSH 会话的首个请求实测 **185,541 token**，其中：
 
-- **工具 schema 96.7%**（473 个工具，514,494 字符）
-- skill 清单 1.6%（29 条，6,831 字符）
-- 系统提示 1.5%
-
-所以——**要砍的是工具目录，不是 skill 描述**。一个腾讯文档 MCP 就占了总 prompt 的 62%。
-把它的 251 个工具收起、改成 3 个工具的索引 + 分派器之后，新会话落到约 7 万 token（6.7% 窗口）。
-
-细节与复现方法见 [`context-engineering/README.md`](context-engineer…
+- **工具 schema 96.7%**（473 个工具，51…
 
 ## 备注（人工）
 

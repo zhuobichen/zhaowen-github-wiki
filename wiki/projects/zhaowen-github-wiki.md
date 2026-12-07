@@ -7,12 +7,12 @@ forks: 0
 last_push: 2026-11-11
 category: 阅读 / 知识库
 archived: false
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 # zhaowen-github-wiki
 
-> 朝闻的 GitHub 项目索引导航：20 个公开项目，按分类 / 语言 / Star 可检索，每周自动刷新
+> 朝闻的 GitHub 项目索引导航：公开项目按分类 / 语言 / Star 可检索，每周自动刷新
 
 | 项 | 值 |
 | --- | --- |

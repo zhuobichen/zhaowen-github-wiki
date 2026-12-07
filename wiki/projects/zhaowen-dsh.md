@@ -4,10 +4,10 @@ visibility: public
 language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-12-04
+last_push: 2026-12-07
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # zhaowen-dsh
@@ -20,7 +20,7 @@ updated: 2026-12-04
 | 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-04 |
+| 最近推送 | 2026-12-07 |
 | 话题 | cordis, deepseek-harness, dsh, dsh-plugin, multi-agent, terminal, tui |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-04
 
 ## 最近一次提交
 
-`36fb3ab` 2026-12-04 — chore(skills): ppt-deck / project-workbench 收进仓库 - 两个技能从 $DSH_HOME/skills 搬进 skills/（与 packages/ 并列）
+`765d080` 2026-12-07 — fix(tencent-docs-index): package.json 去 BOM + 补 files[]，修 CI 红
 
 ## README 摘录
 

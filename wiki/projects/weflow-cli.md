@@ -2,12 +2,12 @@
 name: weflow-cli
 visibility: public
 language: Python
-stars: 217
-forks: 90
-last_push: 2026-12-04
+stars: 227
+forks: 92
+last_push: 2026-12-07
 category: 微信 / 数据采集
 archived: false
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # weflow-cli
@@ -18,9 +18,9 @@ updated: 2026-12-04
 | --- | --- |
 | 可见性 | 公开 |
 | 语言 | Python |
-| ⭐ Star | 217 |
-| 🍴 Fork | 90 |
-| 最近推送 | 2026-12-04 |
+| ⭐ Star | 227 |
+| 🍴 Fork | 92 |
+| 最近推送 | 2026-12-07 |
 | 话题 | ai, backup, chat-history, cli, export, knowledge-base, mcp, wechat, wechat-exporter, wechat4 |
 | License | MIT |
 | 主页 | — |
@@ -28,29 +28,33 @@ updated: 2026-12-04
 
 ## 最近一次提交
 
-`96faacd` 2026-12-04 — chore(release): 1.26.1 —— 引用回复正文不被截断 + search_chats 索引按需自建 两个 P0 issue 的修复一起发： - **#22**：引用回复（`appty
+`d22c360` 2026-12-07 — fix(messages): 引用消息里被引用的媒体不再显示成原始 XML（含 aeskey） - Python: nt_decrypt._quote_display —— <img/<videoms
 
 ## README 摘录
 
-𝗪𝗲𝗙𝗹𝗼𝘄 𝗖𝗟𝗜
+weflow-cli
 
 **简体中文** · [English](./README.en.md)
 
 **把微信变成你的本地第二大脑。** 聊天记录、公众号、收藏、知识库四件事，全部在本机完成——不登录你的账号，也不上传聊天内容。
 
-**[三分钟上手](#三分钟上手)** · **[能力一览](#它替你做什么)** · **[文档](#文档)** · **[更新记录](./CHANGELOG.md)** · **[反馈问题](https://github.com/zhuobichen/weflow-cli/issues)** · **[与同类怎么选](#与同类工具怎么选)**
+**[30 秒看懂](#30-秒看懂)** · **[三分钟上手](#三分钟上手)** · **[能力一览](#能力一览)** · **[文档](#文档)** · **[更新记录](./CHANGELOG.md)** · **[反馈问题](https://github.com/zhuobichen/weflow-cli/issues)** · **[与同类怎么选](#与同类工具怎么选)**
 
-它替你做什么
+30 秒看懂
 
 微信只让你在客户端里翻。weflow-cli 把这些数据交回你手里，并且**回答微信自己答不上来的问题**。
 
-| 你想做的事 | 命令 |
-| 导出聊天记录（HTML / Markdown / JSON / TXT / Excel） | `weflow-cli export "联系人" html` |
-| 查某人某段时间说了什么 | `weflow-cli messages "联系人" -n 20` |
-| 找一句话在哪说的（可限时间/群聊） | `weflow-cli search-messages -q "关键词" --since 30d` |
-| 谁在等我回话 | `weflow-cli awaiting --dry-run` |
-| 我答应过谁什么，后来做了没有 | `weflow-cli promises --days 180` |
-| 和谁的关系在变淡 | `weflow-c…
+装好后，最常用的三件事：
+
+weflow-cli export "联系人A" html              # 把一段聊天导出成可分享的网页
+weflow-cli search-messages -q "关键词" --since 30d   # 全库找一句话在哪说的
+weflow-cli ask "上个月我答应过谁什么"          # 用自然语言问，每条结论挂原话
+
+它不做图形界面，把力气花在**让聊天记录变成能被脚本和 AI 调用的数据**：40 个助手工具；MCP 接口共 36 个工具（32 个由助手工具派生 + 4 个手写），接进 Claude Code 等 AI 编辑器。
+
+效果一览
+
+**一次问答，结论挂得住原话…
 
 ## 备注（人工）
 

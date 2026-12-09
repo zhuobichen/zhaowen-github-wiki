@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-12-06
+last_push: 2026-12-08
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # zhaowen-skill
@@ -20,7 +20,7 @@ updated: 2026-12-07
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-06 |
+| 最近推送 | 2026-12-08 |
 | 话题 | — |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-07
 
 ## 最近一次提交
 
-`2ebc513` 2026-12-06 — revert: 误推到本仓库的事故文档（应属于 zhaowen-dsh）
+`761d52f` 2026-12-08 — feat(skill): dev-blog-distribution 增补技术稿写法（v1.1.0） 按 richtabor/agent-skills 的 technical-writing 方法重写
 
 ## README 摘录
 

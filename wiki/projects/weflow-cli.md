@@ -2,12 +2,12 @@
 name: weflow-cli
 visibility: public
 language: Python
-stars: 227
-forks: 92
-last_push: 2026-12-07
+stars: 235
+forks: 93
+last_push: 2026-12-08
 category: 微信 / 数据采集
 archived: false
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # weflow-cli
@@ -18,9 +18,9 @@ updated: 2026-12-07
 | --- | --- |
 | 可见性 | 公开 |
 | 语言 | Python |
-| ⭐ Star | 227 |
-| 🍴 Fork | 92 |
-| 最近推送 | 2026-12-07 |
+| ⭐ Star | 235 |
+| 🍴 Fork | 93 |
+| 最近推送 | 2026-12-08 |
 | 话题 | ai, backup, chat-history, cli, export, knowledge-base, mcp, wechat, wechat-exporter, wechat4 |
 | License | MIT |
 | 主页 | — |
@@ -28,13 +28,9 @@ updated: 2026-12-07
 
 ## 最近一次提交
 
-`d22c360` 2026-12-07 — fix(messages): 引用消息里被引用的媒体不再显示成原始 XML（含 aeskey） - Python: nt_decrypt._quote_display —— <img/<videoms
+`ef57d76` 2026-12-08 — fix(agent): 数量问法改派 get_stats、zstd 解压上限、探针可复跑 (agent-v1.0.17) 实机测试带出的三处问题 + 一处加固，连同对应文档。 ## 1. 「我有多少个
 
 ## README 摘录
-
-weflow-cli
-
-**简体中文** · [English](./README.en.md)
 
 **把微信变成你的本地第二大脑。** 聊天记录、公众号、收藏、知识库四件事，全部在本机完成——不登录你的账号，也不上传聊天内容。
 
@@ -54,7 +50,9 @@ weflow-cli ask "上个月我答应过谁什么"          # 用自然语言问，
 
 效果一览
 
-**一次问答，结论挂得住原话…
+**一次问答，结论挂得住原话**（`ask` 的判定与组句都在本机，只有问题本身出网选路由）：
+
+$ weflow-cli as…
 
 ## 备注（人工）
 

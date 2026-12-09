@@ -1,13 +1,13 @@
 ---
 name: zhaowen-agent
 visibility: public
-language: JavaScript
+language: Python
 stars: 0
 forks: 0
-last_push: 2026-12-07
+last_push: 2026-12-08
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # zhaowen-agent
@@ -17,10 +17,10 @@ updated: 2026-12-07
 | 项 | 值 |
 | --- | --- |
 | 可见性 | 公开 |
-| 语言 | JavaScript |
+| 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-07 |
+| 最近推送 | 2026-12-08 |
 | 话题 | — |
 | License | — |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-07
 
 ## 最近一次提交
 
-`8722b48` 2026-12-07 — docs: 05 篇补第 4 个坑（晚注册工具让门禁静默失效）；03/README 更新为已落地形态 - 05：新增「工具晚于 agent/created 注册 → 门禁整批漏网」的定案。 MCP c
+`fca4958` 2026-12-08 — docs(05): 把「0 次调用 ≠ 该按需」拆成三类，补「入口型工具」这一种 原来只有一句「0 次的那批不都该删」，举的是下游依赖的例子。但真按数据动手时 还有第二种完全不同的情况，两者处理方式相
 
 ## README 摘录
 

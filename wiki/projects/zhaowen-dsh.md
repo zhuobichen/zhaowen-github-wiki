@@ -4,10 +4,10 @@ visibility: public
 language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-12-07
+last_push: 2026-12-08
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # zhaowen-dsh
@@ -20,7 +20,7 @@ updated: 2026-12-07
 | 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-07 |
+| 最近推送 | 2026-12-08 |
 | 话题 | cordis, deepseek-harness, dsh, dsh-plugin, multi-agent, terminal, tui |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-07
 
 ## 最近一次提交
 
-`765d080` 2026-12-07 — fix(tencent-docs-index): package.json 去 BOM + 补 files[]，修 CI 红
+`2ac8b80` 2026-12-08 — fix(design-workbench): 统一「复制引用」格式——玻璃/艺术字/代码动画等层补上原始材料 用户对比了两条复制引用，发现格式不统一： - gl-archisvaze-liquid-g
 
 ## README 摘录
 

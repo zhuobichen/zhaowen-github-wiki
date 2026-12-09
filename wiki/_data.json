@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T09:19:44.248109+00:00",
+ "generated_at": "2026-12-09T03:47:01.419316+00:00",
  "owner": "zhuobichen",
- "count": 18,
+ "count": 17,
  "repos": [
   {
    "name": "ai-job-command-center",
@@ -30,29 +30,6 @@
     "date": "2026-09-29"
    },
    "page": "projects/ai-job-command-center.md"
-  },
-  {
-   "name": "AndroidApps",
-   "full_name": "zhuobichen/AndroidApps",
-   "visibility": "PUBLIC",
-   "description": "两个自用 Android App：途灵 TuLing（高德地图 + DeepSeek 骑行导航，内嵌专属 harness）与 卷灵 JuanLing（拍试卷 → 本机 DSH 解析 → 答案回传手机）。Java · Material3",
-   "category": "工具 / CLI",
-   "language": "Java",
-   "stars": 1,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-11-30T05:38:35Z",
-   "created_at": "2026-10-25T12:49:13Z",
-   "topics": [],
-   "license": null,
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/AndroidApps",
-   "last_commit": {
-    "sha": "0c02148",
-    "message": "MapMate v0.3: 按「户外地形工具 Topo Outdoor」重做界面——羊皮纸米底+等高线棕、Barlow Condensed 大读数、橙红轨迹、海拔剖面图、难度色标",
-    "date": "2026-11-30"
-   },
-   "page": "projects/AndroidApps.md"
   },
   {
    "name": "digital-humanities-narrative",
@@ -209,10 +186,10 @@
    "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）",
    "category": "微信 / 数据采集",
    "language": "Python",
-   "stars": 227,
-   "forks": 92,
+   "stars": 235,
+   "forks": 93,
    "archived": false,
-   "pushed_at": "2026-12-07T05:20:41Z",
+   "pushed_at": "2026-12-08T15:09:44Z",
    "created_at": "2026-05-12T02:14:39Z",
    "topics": [
     "ai",
@@ -230,9 +207,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/weflow-cli",
    "last_commit": {
-    "sha": "d22c360",
-    "message": "fix(messages): 引用消息里被引用的媒体不再显示成原始 XML（含 aeskey） - Python: nt_decrypt._quote_display —— <img/<videoms",
-    "date": "2026-12-07"
+    "sha": "ef57d76",
+    "message": "fix(agent): 数量问法改派 get_stats、zstd 解压上限、探针可复跑 (agent-v1.0.17) 实机测试带出的三处问题 + 一处加固，连同对应文档。 ## 1. 「我有多少个",
+    "date": "2026-12-08"
    },
    "page": "projects/weflow-cli.md"
   },
@@ -242,45 +219,45 @@
    "visibility": "PUBLIC",
    "description": "",
    "category": "AI / Agent / 插件",
-   "language": "JavaScript",
+   "language": "Python",
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-07T07:49:03Z",
+   "pushed_at": "2026-12-08T07:08:59Z",
    "created_at": "2026-12-04T11:23:38Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-agent",
    "last_commit": {
-    "sha": "8722b48",
-    "message": "docs: 05 篇补第 4 个坑（晚注册工具让门禁静默失效）；03/README 更新为已落地形态 - 05：新增「工具晚于 agent/created 注册 → 门禁整批漏网」的定案。 MCP c",
-    "date": "2026-12-07"
+    "sha": "fca4958",
+    "message": "docs(05): 把「0 次调用 ≠ 该按需」拆成三类，补「入口型工具」这一种 原来只有一句「0 次的那批不都该删」，举的是下游依赖的例子。但真按数据动手时 还有第二种完全不同的情况，两者处理方式相",
+    "date": "2026-12-08"
    },
    "page": "projects/zhaowen-agent.md"
   },
   {
-   "name": "zhaowen-claudemod",
-   "full_name": "zhuobichen/zhaowen-claudemod",
+   "name": "zhaowen-apps",
+   "full_name": "zhuobichen/zhaowen-apps",
    "visibility": "PUBLIC",
-   "description": "我自用的 Claude Code mod 合集（function hooks）：以 marketplace 形式分发，/plugin install 装",
-   "category": "AI / Agent / 插件",
-   "language": "TypeScript",
-   "stars": 0,
+   "description": "自用的 App 与桌面软件合集。目前两个 Android App：MapMate（高德地图 + DeepSeek Agent，骑行导航）与 卷灵（拍试卷 → 本机解析 → 答案回传手机）。Java · Material3",
+   "category": "工具 / CLI",
+   "language": "Java",
+   "stars": 1,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-10-20T04:22:26Z",
-   "created_at": "2026-10-15T04:44:32Z",
+   "pushed_at": "2026-12-09T03:43:13Z",
+   "created_at": "2026-10-25T12:49:13Z",
    "topics": [],
    "license": null,
    "homepage": null,
-   "url": "https://github.com/zhuobichen/zhaowen-claudemod",
+   "url": "https://github.com/zhuobichen/zhaowen-apps",
    "last_commit": {
-    "sha": "5173e32",
-    "message": "fix(moon-band): 模型回复不是字符串时不再炸，并加一条换模型的退路 实测 `$.model.complete` 回来的不是字符串（类型上写着 Promise<string>），于是 `t",
-    "date": "2026-10-20"
+    "sha": "a75b844",
+    "message": "docs: 目录结构里的仓库名同步为新名",
+    "date": "2026-12-09"
    },
-   "page": "projects/zhaowen-claudemod.md"
+   "page": "projects/zhaowen-apps.md"
   },
   {
    "name": "zhaowen-cli",
@@ -306,29 +283,6 @@
    "page": "projects/zhaowen-cli.md"
   },
   {
-   "name": "zhaowen-codexplugin",
-   "full_name": "zhuobichen/zhaowen-codexplugin",
-   "visibility": "PUBLIC",
-   "description": "朝闻的 Codex 插件市场：从 Claude Code 的 mod 移植过来的 skill + MCP 工具",
-   "category": "AI / Agent / 插件",
-   "language": "JavaScript",
-   "stars": 0,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-10-20T04:48:48Z",
-   "created_at": "2026-10-20T04:40:09Z",
-   "topics": [],
-   "license": null,
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/zhaowen-codexplugin",
-   "last_commit": {
-    "sha": "b68bde1",
-    "message": "feat(deepseek-balance): 加 /balance 斜杠命令，修密钥回退与退出崩溃 按官方 spec 和 openai-curated 里的真实样例补齐： - commands/ba",
-    "date": "2026-10-20"
-   },
-   "page": "projects/zhaowen-codexplugin.md"
-  },
-  {
    "name": "zhaowen-dsh",
    "full_name": "zhuobichen/zhaowen-dsh",
    "visibility": "PUBLIC",
@@ -338,7 +292,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-07T08:05:53Z",
+   "pushed_at": "2026-12-08T13:30:00Z",
    "created_at": "2026-10-18T10:01:25Z",
    "topics": [
     "cordis",
@@ -353,9 +307,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-dsh",
    "last_commit": {
-    "sha": "765d080",
-    "message": "fix(tencent-docs-index): package.json 去 BOM + 补 files[]，修 CI 红",
-    "date": "2026-12-07"
+    "sha": "2ac8b80",
+    "message": "fix(design-workbench): 统一「复制引用」格式——玻璃/艺术字/代码动画等层补上原始材料 用户对比了两条复制引用，发现格式不统一： - gl-archisvaze-liquid-g",
+    "date": "2026-12-08"
    },
    "page": "projects/zhaowen-dsh.md"
   },
@@ -421,6 +375,29 @@
    "page": "projects/zhaowen-mcp.md"
   },
   {
+   "name": "zhaowen-mods",
+   "full_name": "zhuobichen/zhaowen-mods",
+   "visibility": "PUBLIC",
+   "description": "给 AI 客户端做的外挂合集（一个仓库两个市场）：Claude Code 3 个 mod（余额/月相/读书窗格）+ Codex 插件（deepseek-balance 移植版）",
+   "category": "AI / Agent / 插件",
+   "language": "TypeScript",
+   "stars": 0,
+   "forks": 0,
+   "archived": false,
+   "pushed_at": "2026-12-08T12:05:50Z",
+   "created_at": "2026-10-15T04:44:32Z",
+   "topics": [],
+   "license": null,
+   "homepage": null,
+   "url": "https://github.com/zhuobichen/zhaowen-mods",
+   "last_commit": {
+    "sha": "0638489",
+    "message": "docs(MODS): 仓库改名后的路径/命令统一为 zhaowen-mods，补 Codex 插件一行 - clone 地址、本地 marketplace 路径、SSH remote 均改为 zha",
+    "date": "2026-12-08"
+   },
+   "page": "projects/zhaowen-mods.md"
+  },
+  {
    "name": "zhaowen-otherplugins",
    "full_name": "zhuobichen/zhaowen-otherplugins",
    "visibility": "PUBLIC",
@@ -453,16 +430,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-06T13:58:44Z",
+   "pushed_at": "2026-12-08T04:42:59Z",
    "created_at": "2026-08-26T15:40:12Z",
    "topics": [],
    "license": "MIT",
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-skill",
    "last_commit": {
-    "sha": "2ebc513",
-    "message": "revert: 误推到本仓库的事故文档（应属于 zhaowen-dsh）",
-    "date": "2026-12-06"
+    "sha": "761d52f",
+    "message": "feat(skill): dev-blog-distribution 增补技术稿写法（v1.1.0） 按 richtabor/agent-skills 的 technical-writing 方法重写",
+    "date": "2026-12-08"
    },
    "page": "projects/zhaowen-skill.md"
   },
@@ -476,16 +453,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-07T01:35:00Z",
+   "pushed_at": "2026-12-09T03:42:52Z",
    "created_at": "2026-08-15T17:25:44Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhuobichen",
    "last_commit": {
-    "sha": "05dfe84",
-    "message": "generated 3D contribution profile",
-    "date": "2026-12-07"
+    "sha": "6ab80ed",
+    "message": "docs(profile): AndroidApps 改名 zhaowen-apps，同步链接与描述",
+    "date": "2026-12-09"
    },
    "page": "projects/zhuobichen.md"
   }

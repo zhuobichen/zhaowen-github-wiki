@@ -4,10 +4,10 @@ visibility: public
 language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-12-09
+last_push: 2026-12-11
 category: 工具 / CLI
 archived: false
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # zhuobichen
@@ -20,7 +20,7 @@ updated: 2026-12-09
 | 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-09 |
+| 最近推送 | 2026-12-11 |
 | 话题 | — |
 | License | — |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-09
 
 ## 最近一次提交
 
-`6ab80ed` 2026-12-09 — docs(profile): AndroidApps 改名 zhaowen-apps，同步链接与描述
+`9f5a56e` 2026-12-11 — docs(profile): 研究方向的措辞改为「机械计算以及建模」，移除大气科学项目区块
 
 ## README 摘录
 
@@ -38,9 +38,9 @@ Zhao Wen
 
 👋 About Me
 
-你好，我是 Zhao Wen（朝闻）。兴趣是 **Agent 与 AI-native 工具的构建与应用**，也研究 **计算大气科学**。业余喜欢文学、游戏、骑行、跑步，和到处闲逛。
+你好，我是 Zhao Wen（朝闻）。兴趣是 **Agent 与 AI-native 工具的构建与应用**，也研究 **机械计算以及建模**。业余喜欢文学、游戏、骑行、跑步，和到处闲逛。
 
-> I **build and apply AI agents and AI-native tools**, and work on **computational atmospheric science**.
+> I **build and apply AI agents and AI-native tools**, and work on **computational mechanics and modeling**.
 
 🔗 Social accounts
 
@@ -58,7 +58,7 @@ Zhao Wen
 工具箱
 
 | Project | Description |
-| [zhaowen-mcp](https://github.com/zhuobichen/zhaowen-mcp) | 15 个自用 MCP 服务，供 Claude Code 等客户端调用：网页搜索与抓取、知识库读写、只读查 QQ 邮箱、逐小时天气、…
+| [zhaowen-mcp](https://github.com/zhuobichen/zhaowen-mcp) | 15 个自用 MCP 服务，供 Claude Code 等客户端调用：网页搜索与抓取、知识库读写、只读查 QQ 邮箱、逐…
 
 ## 备注（人工）
 

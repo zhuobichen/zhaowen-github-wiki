@@ -2,12 +2,12 @@
 name: weflow-cli
 visibility: public
 language: Python
-stars: 235
-forks: 93
-last_push: 2026-12-08
+stars: 247
+forks: 99
+last_push: 2026-12-09
 category: 微信 / 数据采集
 archived: false
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # weflow-cli
@@ -18,9 +18,9 @@ updated: 2026-12-09
 | --- | --- |
 | 可见性 | 公开 |
 | 语言 | Python |
-| ⭐ Star | 235 |
-| 🍴 Fork | 93 |
-| 最近推送 | 2026-12-08 |
+| ⭐ Star | 247 |
+| 🍴 Fork | 99 |
+| 最近推送 | 2026-12-09 |
 | 话题 | ai, backup, chat-history, cli, export, knowledge-base, mcp, wechat, wechat-exporter, wechat4 |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-09
 
 ## 最近一次提交
 
-`ef57d76` 2026-12-08 — fix(agent): 数量问法改派 get_stats、zstd 解压上限、探针可复跑 (agent-v1.0.17) 实机测试带出的三处问题 + 一处加固，连同对应文档。 ## 1. 「我有多少个
+`ff10fe0` 2026-12-09 — chore(daily): Windows 侧加标记文件闸，防止和 Linux 重复发信 2026-12-09 那天两个调度器同时在发：Windows 23:30 读本机稀疏库（31 篇）， Linu
 
 ## README 摘录
 

@@ -7,7 +7,7 @@ forks: 0
 last_push: 2026-12-09
 category: 工具 / CLI
 archived: false
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # zhaowen-apps
@@ -28,7 +28,7 @@ updated: 2026-12-09
 
 ## 最近一次提交
 
-`a75b844` 2026-12-09 — docs: 目录结构里的仓库名同步为新名
+`0f389d1` 2026-12-09 — docs(zhaowen-app): 上游需求评审稿与维护者实施规格；设计稿同步「不提 issue/PR」流程 新增 docs/weflow-cli-requirements-review.md（R1
 
 ## README 摘录
 

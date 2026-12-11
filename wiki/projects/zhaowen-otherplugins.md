@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-11-30
+last_push: 2026-12-10
 category: AI / Agent / 插件
 archived: false
-updated: 2026-11-30
+updated: 2026-12-11
 ---
 
 # zhaowen-otherplugins
@@ -20,7 +20,7 @@ updated: 2026-11-30
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-11-30 |
+| 最近推送 | 2026-12-10 |
 | 话题 | — |
 | License | — |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-11-30
 
 ## 最近一次提交
 
-`2f0cee2` 2026-11-30 — feat(zotero-theme): 增加一键安装脚本，封装 prefs.js 覆盖坑
+`20d28a2` 2026-12-10 — feat(paper-suite): 导入稿件自动标记 Cite —— 让别人也有这条数据 之前 Cite 是从旧 CSV 继承的，新插件根本不会算，别人装了永远没有。现在补上： 菜单「导入我的论文（
 
 ## README 摘录
 

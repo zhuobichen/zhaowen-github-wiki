@@ -1,36 +1,8 @@
 {
- "generated_at": "2026-12-11T12:28:58.641371+00:00",
+ "generated_at": "2026-12-11T14:17:48.964757+00:00",
  "owner": "zhuobichen",
- "count": 16,
+ "count": 15,
  "repos": [
-  {
-   "name": "ai-job-command-center",
-   "full_name": "zhuobichen/ai-job-command-center",
-   "visibility": "PUBLIC",
-   "description": "AI 驱动的本地求职助手（面向中国招聘市场）",
-   "category": "AI / Agent / 插件",
-   "language": "Python",
-   "stars": 0,
-   "forks": 0,
-   "archived": false,
-   "pushed_at": "2026-09-29T15:17:33Z",
-   "created_at": "2026-05-31T06:17:10Z",
-   "topics": [
-    "ai-agent",
-    "automation",
-    "china-job-market",
-    "job-search"
-   ],
-   "license": "MIT",
-   "homepage": null,
-   "url": "https://github.com/zhuobichen/ai-job-command-center",
-   "last_commit": {
-    "sha": "14c0e3f",
-    "message": "feat(简历): build_resume.py 新增 --ai 开关, 生成岗位适配版 - 源文件取 \"-AI\" 后缀 (如 简历-正式版-背景-AI.md) - 产物加 _AI 后缀, 与原版并",
-    "date": "2026-09-29"
-   },
-   "page": "projects/ai-job-command-center.md"
-  },
   {
    "name": "digital-humanities-narrative",
    "full_name": "zhuobichen/digital-humanities-narrative",
@@ -241,16 +213,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-10-23T16:51:05Z",
+   "pushed_at": "2026-12-11T14:17:04Z",
    "created_at": "2026-10-23T16:50:48Z",
    "topics": [],
    "license": "MIT",
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-cli",
    "last_commit": {
-    "sha": "ec57390",
-    "message": "docs: 修正历史查看方式的说明",
-    "date": "2026-10-23"
+    "sha": "c13ea91",
+    "message": "refactor(audio-brief): 单文件拆成 6 个模块（纯搬运，逻辑未改） 1645 行的 audio_brief.py 拆成： - prompts.py 所有模型模板（最常改的部分，判",
+    "date": "2026-12-11"
    },
    "page": "projects/zhaowen-cli.md"
   },
@@ -425,15 +397,15 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-11T12:27:25Z",
+   "pushed_at": "2026-12-11T12:32:52Z",
    "created_at": "2026-08-15T17:25:44Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhuobichen",
    "last_commit": {
-    "sha": "9f5a56e",
-    "message": "docs(profile): 研究方向的措辞改为「机械计算以及建模」，移除大气科学项目区块",
+    "sha": "54e19b5",
+    "message": "chore: 3D 贡献图从每小时改为每周一次，避免主页历史被自动提交淹没",
     "date": "2026-12-11"
    },
    "page": "projects/zhuobichen.md"

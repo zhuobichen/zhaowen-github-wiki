@@ -1,14 +1,14 @@
 # GitHub 项目 Wiki
 
-> 自动生成，每周刷新。最后更新：2026-12-11 12:28 UTC
+> 自动生成，每周刷新。最后更新：2026-12-11 14:17 UTC
 > 生成脚本：`scripts/build_wiki.py`｜机器可读数据：`_data.json`
 
 ## 总览
 
 | 指标 | 值 |
 | --- | --- |
-| 仓库总数 | 16 |
-| 公开 / 私有 | 16 / 0 |
+| 仓库总数 | 15 |
+| 公开 / 私有 | 15 / 0 |
 | 归档 | 0 |
 | 总 Star | 250 |
 | 总 Fork | 99 |
@@ -32,12 +32,11 @@ grep -l "visibility: private" wiki/projects/*.md
 | [qchat-cli](projects/qchat-cli.md) | 微信 / 数据采集 | 公开 | TypeScript | 1 | 0 | 2026-11-16 | QQ 聊天记录导出 / 消息监听 / 群管理 / QQ 空间自动化的命令行工具；… |
 | [zhaowen-apps](projects/zhaowen-apps.md) | 工具 / CLI | 公开 | Java | 1 | 0 | 2026-12-09 | 自用的 App 与桌面软件合集。目前两个 Android App：MapMate… |
 | [zhaowen-mcp](projects/zhaowen-mcp.md) | AI / Agent / 插件 | 公开 | TypeScript | 1 | 0 | 2026-12-05 | 个人自用的 MCP 服务集合（15 个）：中文平台数据（小红书 / B站 / 热… |
-| [ai-job-command-center](projects/ai-job-command-center.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-09-29 | AI 驱动的本地求职助手（面向中国招聘市场） |
 | [digital-humanities-narrative](projects/digital-humanities-narrative.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-11-11 | 数字人文叙事 AI 分析引擎：人物关系网络与叙事生成（CLI + Web） |
 | [Ember](projects/Ember.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-11-05 | 从聊天记录中用 AI 生成人生纪念碑的数字悼亡工具 |
 | [pilgrim-intel](projects/pilgrim-intel.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-12-04 | 统一 AI 情报聚合系统：多信源抓取、AI 摘要与 MCP 可查询 |
 | [zhaowen-agent](projects/zhaowen-agent.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-12-08 | （无描述） |
-| [zhaowen-cli](projects/zhaowen-cli.md) | 工具 / CLI | 公开 | Python | 0 | 0 | 2026-10-23 | 个人自用 CLI 小工具集：OneNote 读取 / Windows 便签 / … |
+| [zhaowen-cli](projects/zhaowen-cli.md) | 工具 / CLI | 公开 | Python | 0 | 0 | 2026-12-11 | 个人自用 CLI 小工具集：OneNote 读取 / Windows 便签 / … |
 | [zhaowen-dsh](projects/zhaowen-dsh.md) | AI / Agent / 插件 | 公开 | JavaScript | 0 | 0 | 2026-12-11 | DSH 工具集：多 Agent 团队编排插件 @zhuobichen/dsh-t… |
 | [zhaowen-github-wiki](projects/zhaowen-github-wiki.md) | 阅读 / 知识库 | 公开 | Python | 0 | 0 | 2026-11-11 | 朝闻的 GitHub 项目索引导航：公开项目按分类 / 语言 / Star 可检… |
 | [zhaowen-mods](projects/zhaowen-mods.md) | AI / Agent / 插件 | 公开 | TypeScript | 0 | 0 | 2026-12-08 | 给 AI 客户端做的外挂合集（一个仓库两个市场）：Claude Code 3 个… |
@@ -52,10 +51,9 @@ grep -l "visibility: private" wiki/projects/*.md
 - [weflow-cli](projects/weflow-cli.md) — 本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）
 - [qchat-cli](projects/qchat-cli.md) — QQ 聊天记录导出 / 消息监听 / 群管理 / QQ 空间自动化的命令行工具；基于 OneBot + NapCat，支持 AI 群日报与私聊机器人。
 
-### AI / Agent / 插件（10）
+### AI / Agent / 插件（9）
 
 - [zhaowen-mcp](projects/zhaowen-mcp.md) — 个人自用的 MCP 服务集合（15 个）：中文平台数据（小红书 / B站 / 热榜）、智能体会话检索、代码审阅、SSH 文件管理、识图生图生视频、API 用量监测等，供 Claude Code 等 MCP 客户端调用
-- [ai-job-command-center](projects/ai-job-command-center.md) — AI 驱动的本地求职助手（面向中国招聘市场）
 - [digital-humanities-narrative](projects/digital-humanities-narrative.md) — 数字人文叙事 AI 分析引擎：人物关系网络与叙事生成（CLI + Web）
 - [Ember](projects/Ember.md) — 从聊天记录中用 AI 生成人生纪念碑的数字悼亡工具
 - [pilgrim-intel](projects/pilgrim-intel.md) — 统一 AI 情报聚合系统：多信源抓取、AI 摘要与 MCP 可查询

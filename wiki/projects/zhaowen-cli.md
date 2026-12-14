@@ -7,7 +7,7 @@ forks: 0
 last_push: 2026-12-11
 category: 工具 / CLI
 archived: false
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # zhaowen-cli
@@ -28,7 +28,7 @@ updated: 2026-12-11
 
 ## 最近一次提交
 
-`c13ea91` 2026-12-11 — refactor(audio-brief): 单文件拆成 6 个模块（纯搬运，逻辑未改） 1645 行的 audio_brief.py 拆成： - prompts.py 所有模型模板（最常改的部分，判
+`a4d911a` 2026-12-11 — fix(audio-brief): cron 里把 AI 并发预算调到 900 秒，避免大批量日触发降级熔断 2026-12-11 实测：1043 篇、10 并发、每篇约 2.5 秒 ≈ 260 秒，
 
 ## README 摘录
 

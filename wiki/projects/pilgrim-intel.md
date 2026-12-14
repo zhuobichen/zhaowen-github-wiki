@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-12-04
+last_push: 2026-12-12
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 # pilgrim-intel
@@ -20,7 +20,7 @@ updated: 2026-12-07
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-04 |
+| 最近推送 | 2026-12-12 |
 | 话题 | ai-summary, information-aggregation, intelligence, mcp, rss |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-07
 
 ## 最近一次提交
 
-`8187deb` 2026-12-04 — feat(community): 把 GameHub 剩余客户端收成社区搜索小工具 - 新增 pilgrim/community.py：小黑盒 / B站 / TapTap / NGA 跨平台关键词查询
+`e79c810` 2026-12-12 — feat(podcast): 每日 30 分钟语音播报（参考 audio-brief） - 新增 pilgrim/podcast.py：读当天四板块日报 → 按板块写口播稿（qwen-flash 逐段
 
 ## README 摘录
 

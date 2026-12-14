@@ -2,12 +2,12 @@
 name: weflow-cli
 visibility: public
 language: Python
-stars: 247
+stars: 256
 forks: 99
-last_push: 2026-12-09
+last_push: 2026-12-13
 category: 微信 / 数据采集
 archived: false
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # weflow-cli
@@ -18,9 +18,9 @@ updated: 2026-12-11
 | --- | --- |
 | 可见性 | 公开 |
 | 语言 | Python |
-| ⭐ Star | 247 |
+| ⭐ Star | 256 |
 | 🍴 Fork | 99 |
-| 最近推送 | 2026-12-09 |
+| 最近推送 | 2026-12-13 |
 | 话题 | ai, backup, chat-history, cli, export, knowledge-base, mcp, wechat, wechat-exporter, wechat4 |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-11
 
 ## 最近一次提交
 
-`ff10fe0` 2026-12-09 — chore(daily): Windows 侧加标记文件闸，防止和 Linux 重复发信 2026-12-09 那天两个调度器同时在发：Windows 23:30 读本机稀疏库（31 篇）， Linu
+`f78573d` 2026-12-13 — test(assistant): 补齐 6 个未执行的工具体分支，"all 40 tool branches" 声明成真 核查发现覆盖声明漂移：PROJECT_STATE 写"all 40 tool 
 
 ## README 摘录
 

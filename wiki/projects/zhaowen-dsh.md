@@ -4,10 +4,10 @@ visibility: public
 language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-12-11
+last_push: 2026-12-13
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # zhaowen-dsh
@@ -20,7 +20,7 @@ updated: 2026-12-11
 | 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-11 |
+| 最近推送 | 2026-12-13 |
 | 话题 | cordis, deepseek-harness, dsh, dsh-plugin, multi-agent, terminal, tui |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-11
 
 ## 最近一次提交
 
-`380be95` 2026-12-11 — feat(md-editor): 自动识别文章目录（标题大纲），点击直接跳到对应段落 > 之前理解偏了：说的是 Markdown 的「目录」，不是文件夹目录。 - 新增 parseHeadings()
+`13f21d3` 2026-12-13 — feat(md-editor): view last committed version (read-only, no revert)
 
 ## README 摘录
 

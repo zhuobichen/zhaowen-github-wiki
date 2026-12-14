@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:17:48.964757+00:00",
+ "generated_at": "2026-12-14T15:09:45.316337+00:00",
  "owner": "zhuobichen",
  "count": 15,
  "repos": [
@@ -70,7 +70,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-04T16:07:10Z",
+   "pushed_at": "2026-12-12T11:59:36Z",
    "created_at": "2026-06-30T04:01:00Z",
    "topics": [
     "ai-summary",
@@ -83,9 +83,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/pilgrim-intel",
    "last_commit": {
-    "sha": "8187deb",
-    "message": "feat(community): 把 GameHub 剩余客户端收成社区搜索小工具 - 新增 pilgrim/community.py：小黑盒 / B站 / TapTap / NGA 跨平台关键词查询",
-    "date": "2026-12-04"
+    "sha": "e79c810",
+    "message": "feat(podcast): 每日 30 分钟语音播报（参考 audio-brief） - 新增 pilgrim/podcast.py：读当天四板块日报 → 按板块写口播稿（qwen-flash 逐段",
+    "date": "2026-12-12"
    },
    "page": "projects/pilgrim-intel.md"
   },
@@ -130,10 +130,10 @@
    "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）",
    "category": "微信 / 数据采集",
    "language": "Python",
-   "stars": 247,
+   "stars": 256,
    "forks": 99,
    "archived": false,
-   "pushed_at": "2026-12-09T16:27:12Z",
+   "pushed_at": "2026-12-13T16:21:57Z",
    "created_at": "2026-05-12T02:14:39Z",
    "topics": [
     "ai",
@@ -151,9 +151,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/weflow-cli",
    "last_commit": {
-    "sha": "ff10fe0",
-    "message": "chore(daily): Windows 侧加标记文件闸，防止和 Linux 重复发信 2026-12-09 那天两个调度器同时在发：Windows 23:30 读本机稀疏库（31 篇）， Linu",
-    "date": "2026-12-09"
+    "sha": "f78573d",
+    "message": "test(assistant): 补齐 6 个未执行的工具体分支，\"all 40 tool branches\" 声明成真 核查发现覆盖声明漂移：PROJECT_STATE 写\"all 40 tool ",
+    "date": "2026-12-13"
    },
    "page": "projects/weflow-cli.md"
   },
@@ -213,15 +213,15 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-11T14:17:04Z",
+   "pushed_at": "2026-12-11T16:59:05Z",
    "created_at": "2026-10-23T16:50:48Z",
    "topics": [],
    "license": "MIT",
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-cli",
    "last_commit": {
-    "sha": "c13ea91",
-    "message": "refactor(audio-brief): 单文件拆成 6 个模块（纯搬运，逻辑未改） 1645 行的 audio_brief.py 拆成： - prompts.py 所有模型模板（最常改的部分，判",
+    "sha": "a4d911a",
+    "message": "fix(audio-brief): cron 里把 AI 并发预算调到 900 秒，避免大批量日触发降级熔断 2026-12-11 实测：1043 篇、10 并发、每篇约 2.5 秒 ≈ 260 秒，",
     "date": "2026-12-11"
    },
    "page": "projects/zhaowen-cli.md"
@@ -236,7 +236,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-11T07:48:23Z",
+   "pushed_at": "2026-12-13T15:19:31Z",
    "created_at": "2026-10-18T10:01:25Z",
    "topics": [
     "cordis",
@@ -251,9 +251,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-dsh",
    "last_commit": {
-    "sha": "380be95",
-    "message": "feat(md-editor): 自动识别文章目录（标题大纲），点击直接跳到对应段落 > 之前理解偏了：说的是 Markdown 的「目录」，不是文件夹目录。 - 新增 parseHeadings()",
-    "date": "2026-12-11"
+    "sha": "13f21d3",
+    "message": "feat(md-editor): view last committed version (read-only, no revert)",
+    "date": "2026-12-13"
    },
    "page": "projects/zhaowen-dsh.md"
   },
@@ -397,16 +397,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-11T12:32:52Z",
+   "pushed_at": "2026-12-13T11:02:29Z",
    "created_at": "2026-08-15T17:25:44Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhuobichen",
    "last_commit": {
-    "sha": "54e19b5",
-    "message": "chore: 3D 贡献图从每小时改为每周一次，避免主页历史被自动提交淹没",
-    "date": "2026-12-11"
+    "sha": "7be565b",
+    "message": "generated 3D contribution profile",
+    "date": "2026-12-13"
    },
    "page": "projects/zhuobichen.md"
   }

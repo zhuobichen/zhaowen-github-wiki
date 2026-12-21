@@ -7,12 +7,12 @@ forks: 0
 last_push: 2026-12-08
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 # zhaowen-agent
 
-> （无描述）
+> 智能体控制经验笔记本：上下文工程、按需 MCP、热重载边界等方法沉淀（存方法不存实现），附练习小工具
 
 | 项 | 值 |
 | --- | --- |

@@ -2,12 +2,12 @@
 name: weflow-cli
 visibility: public
 language: Python
-stars: 256
-forks: 99
-last_push: 2026-12-13
+stars: 282
+forks: 104
+last_push: 2026-12-20
 category: 微信 / 数据采集
 archived: false
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 # weflow-cli
@@ -18,9 +18,9 @@ updated: 2026-12-14
 | --- | --- |
 | 可见性 | 公开 |
 | 语言 | Python |
-| ⭐ Star | 256 |
-| 🍴 Fork | 99 |
-| 最近推送 | 2026-12-13 |
+| ⭐ Star | 282 |
+| 🍴 Fork | 104 |
+| 最近推送 | 2026-12-20 |
 | 话题 | ai, backup, chat-history, cli, export, knowledge-base, mcp, wechat, wechat-exporter, wechat4 |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-14
 
 ## 最近一次提交
 
-`f78573d` 2026-12-13 — test(assistant): 补齐 6 个未执行的工具体分支，"all 40 tool branches" 声明成真 核查发现覆盖声明漂移：PROJECT_STATE 写"all 40 tool 
+`884f955` 2026-12-20 — docs(mcp): README 加可直接粘贴的 MCP 配置示例与验证步骤
 
 ## README 摘录
 
@@ -46,7 +46,7 @@ weflow-cli export "联系人A" html              # 把一段聊天导出成可�
 weflow-cli search-messages -q "关键词" --since 30d   # 全库找一句话在哪说的
 weflow-cli ask "上个月我答应过谁什么"          # 用自然语言问，每条结论挂原话
 
-它不做图形界面，把力气花在**让聊天记录变成能被脚本和 AI 调用的数据**：40 个助手工具；MCP 接口共 36 个工具（32 个由助手工具派生 + 4 个手写），接进 Claude Code 等 AI 编辑器。
+它不做图形界面，把力气花在**让聊天记录变成能被脚本和 AI 调用的数据**：43 个助手工具；MCP 接口共 39 个工具（35 个由助手工具派生 + 4 个手写），接进 Claude Code 等 AI 编辑器。
 
 效果一览
 

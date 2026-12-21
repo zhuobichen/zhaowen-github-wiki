@@ -4,10 +4,10 @@ visibility: public
 language: JavaScript
 stars: 0
 forks: 0
-last_push: 2026-12-13
+last_push: 2026-12-17
 category: AI / Agent / 插件
 archived: false
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 # zhaowen-dsh
@@ -20,7 +20,7 @@ updated: 2026-12-14
 | 语言 | JavaScript |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-13 |
+| 最近推送 | 2026-12-17 |
 | 话题 | cordis, deepseek-harness, dsh, dsh-plugin, multi-agent, terminal, tui |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-14
 
 ## 最近一次提交
 
-`13f21d3` 2026-12-13 — feat(md-editor): view last committed version (read-only, no revert)
+`3ec89ab` 2026-12-17 — fix(dsh-one): 补回丢失的 lib/state.js 与 lib/wiki.js lib/ 目录不在了（git 里也从未跟踪过），dsh-one 导入 ./lib/state.js 时 E
 
 ## README 摘录
 

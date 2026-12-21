@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:09:45.316337+00:00",
+ "generated_at": "2026-12-21T06:44:38.227885+00:00",
  "owner": "zhuobichen",
  "count": 15,
  "repos": [
@@ -130,10 +130,10 @@
    "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）",
    "category": "微信 / 数据采集",
    "language": "Python",
-   "stars": 256,
-   "forks": 99,
+   "stars": 282,
+   "forks": 104,
    "archived": false,
-   "pushed_at": "2026-12-13T16:21:57Z",
+   "pushed_at": "2026-12-20T17:20:50Z",
    "created_at": "2026-05-12T02:14:39Z",
    "topics": [
     "ai",
@@ -151,9 +151,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/weflow-cli",
    "last_commit": {
-    "sha": "f78573d",
-    "message": "test(assistant): 补齐 6 个未执行的工具体分支，\"all 40 tool branches\" 声明成真 核查发现覆盖声明漂移：PROJECT_STATE 写\"all 40 tool ",
-    "date": "2026-12-13"
+    "sha": "884f955",
+    "message": "docs(mcp): README 加可直接粘贴的 MCP 配置示例与验证步骤",
+    "date": "2026-12-20"
    },
    "page": "projects/weflow-cli.md"
   },
@@ -161,7 +161,7 @@
    "name": "zhaowen-agent",
    "full_name": "zhuobichen/zhaowen-agent",
    "visibility": "PUBLIC",
-   "description": "",
+   "description": "智能体控制经验笔记本：上下文工程、按需 MCP、热重载边界等方法沉淀（存方法不存实现），附练习小工具",
    "category": "AI / Agent / 插件",
    "language": "Python",
    "stars": 0,
@@ -190,16 +190,16 @@
    "stars": 1,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-09T04:39:06Z",
+   "pushed_at": "2026-12-21T06:02:46Z",
    "created_at": "2026-10-25T12:49:13Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-apps",
    "last_commit": {
-    "sha": "0f389d1",
-    "message": "docs(zhaowen-app): 上游需求评审稿与维护者实施规格；设计稿同步「不提 issue/PR」流程 新增 docs/weflow-cli-requirements-review.md（R1",
-    "date": "2026-12-09"
+    "sha": "62d2d28",
+    "message": "feat(Lingtai): 灵台迁入并做成 Windows 桌面软件 - 从原独立仓库 lingtai-reader 迁入 Lingtai/（源码、static、内置书库卡片；49 个提交的历史以 ",
+    "date": "2026-12-21"
    },
    "page": "projects/zhaowen-apps.md"
   },
@@ -213,16 +213,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-11T16:59:05Z",
+   "pushed_at": "2026-12-15T10:39:12Z",
    "created_at": "2026-10-23T16:50:48Z",
    "topics": [],
    "license": "MIT",
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-cli",
    "last_commit": {
-    "sha": "a4d911a",
-    "message": "fix(audio-brief): cron 里把 AI 并发预算调到 900 秒，避免大批量日触发降级熔断 2026-12-11 实测：1043 篇、10 并发、每篇约 2.5 秒 ≈ 260 秒，",
-    "date": "2026-12-11"
+    "sha": "47c9c0a",
+    "message": "docs(iflytek-pokee-acp): 补充「有线传输保护」与 BLE GATT 发现 - 更正：设备当前未暴露存储不等于不支持 USB 导出；官方 Android App 2.4.1 字符",
+    "date": "2026-12-15"
    },
    "page": "projects/zhaowen-cli.md"
   },
@@ -236,7 +236,7 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-13T15:19:31Z",
+   "pushed_at": "2026-12-17T15:45:17Z",
    "created_at": "2026-10-18T10:01:25Z",
    "topics": [
     "cordis",
@@ -251,9 +251,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhaowen-dsh",
    "last_commit": {
-    "sha": "13f21d3",
-    "message": "feat(md-editor): view last committed version (read-only, no revert)",
-    "date": "2026-12-13"
+    "sha": "3ec89ab",
+    "message": "fix(dsh-one): 补回丢失的 lib/state.js 与 lib/wiki.js lib/ 目录不在了（git 里也从未跟踪过），dsh-one 导入 ./lib/state.js 时 E",
+    "date": "2026-12-17"
    },
    "page": "projects/zhaowen-dsh.md"
   },
@@ -397,16 +397,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-13T11:02:29Z",
+   "pushed_at": "2026-12-20T03:03:26Z",
    "created_at": "2026-08-15T17:25:44Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhuobichen",
    "last_commit": {
-    "sha": "7be565b",
+    "sha": "8ea1d99",
     "message": "generated 3D contribution profile",
-    "date": "2026-12-13"
+    "date": "2026-12-20"
    },
    "page": "projects/zhuobichen.md"
   }

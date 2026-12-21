@@ -4,10 +4,10 @@ visibility: public
 language: Python
 stars: 0
 forks: 0
-last_push: 2026-12-11
+last_push: 2026-12-15
 category: 工具 / CLI
 archived: false
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 # zhaowen-cli
@@ -20,7 +20,7 @@ updated: 2026-12-14
 | 语言 | Python |
 | ⭐ Star | 0 |
 | 🍴 Fork | 0 |
-| 最近推送 | 2026-12-11 |
+| 最近推送 | 2026-12-15 |
 | 话题 | — |
 | License | MIT |
 | 主页 | — |
@@ -28,7 +28,7 @@ updated: 2026-12-14
 
 ## 最近一次提交
 
-`a4d911a` 2026-12-11 — fix(audio-brief): cron 里把 AI 并发预算调到 900 秒，避免大批量日触发降级熔断 2026-12-11 实测：1043 篇、10 并发、每篇约 2.5 秒 ≈ 260 秒，
+`47c9c0a` 2026-12-15 — docs(iflytek-pokee-acp): 补充「有线传输保护」与 BLE GATT 发现 - 更正：设备当前未暴露存储不等于不支持 USB 导出；官方 Android App 2.4.1 字符
 
 ## README 摘录
 
@@ -41,10 +41,7 @@ zhaowen-cli
 | winotes-cli | [`winnote-cli/`](winnote-cli/) | Windows 便签的命令行接口（JSON 输出，AI 友好），PyPI 已发布 `winotes-cli` |
 | 智能体对话管理 | [`agent-dialog-management/`](agent-dialog-management/) | 统一管理本机 Claude Code / Codex 对话记录：查找、查看、导出与一键恢复会话（含 SKILL.md，可作 skill 挂载） |
 | 跑步简报 audio-brief | [`audio-brief/`](audio-brief/) | 把当天公众号 AI 文章压成 30 分钟跑步听的中文口播稿（mp3 + 逐字稿 + 邮件），Jev 打分排序、重大新闻保底 |
-
-收录说明
-
-- 2026-10 由 `OneNote-cli`、`winnote-cli`、`agent-dialog_management` 三库合并而成，**各自 git 历史完整保留**（`git log --graph` 可见全部原始提…
+| 讯飞 Pokee USB HID (ACP) | [`iflytek-pokee-acp/`](iflytek-pokee-acp/) | 讯飞录音笔 Pokee 的 MVsilicon ACP 协议只读客户端与逆向报告：已确认 MI_04 …
 
 ## 备注（人工）
 

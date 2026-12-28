@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:44:38.227885+00:00",
+ "generated_at": "2026-12-28T07:39:16.164557+00:00",
  "owner": "zhuobichen",
  "count": 15,
  "repos": [
@@ -127,13 +127,13 @@
    "name": "weflow-cli",
    "full_name": "zhuobichen/weflow-cli",
    "visibility": "PUBLIC",
-   "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）",
+   "description": "本地优先的微信数据工具与 AI 接入平台：聊天记录、收藏与朋友圈、公众号日报、知识库、年度报告；CLI + 本地阅读器 + MCP",
    "category": "微信 / 数据采集",
    "language": "Python",
-   "stars": 282,
-   "forks": 104,
+   "stars": 352,
+   "forks": 134,
    "archived": false,
-   "pushed_at": "2026-12-20T17:20:50Z",
+   "pushed_at": "2026-12-27T20:15:36Z",
    "created_at": "2026-05-12T02:14:39Z",
    "topics": [
     "ai",
@@ -151,9 +151,9 @@
    "homepage": null,
    "url": "https://github.com/zhuobichen/weflow-cli",
    "last_commit": {
-    "sha": "884f955",
-    "message": "docs(mcp): README 加可直接粘贴的 MCP 配置示例与验证步骤",
-    "date": "2026-12-20"
+    "sha": "724aa30",
+    "message": "feat(brand): 品牌资产升级与 README 通用平台定位重构（D-266） - 品牌资产：新蓝发吉祥物 + 终端气泡 + weflow-cli 字标（源图入库 docs/assets/br",
+    "date": "2026-12-27"
    },
    "page": "projects/weflow-cli.md"
   },
@@ -397,16 +397,16 @@
    "stars": 0,
    "forks": 0,
    "archived": false,
-   "pushed_at": "2026-12-20T03:03:26Z",
+   "pushed_at": "2026-12-27T03:44:19Z",
    "created_at": "2026-08-15T17:25:44Z",
    "topics": [],
    "license": null,
    "homepage": null,
    "url": "https://github.com/zhuobichen/zhuobichen",
    "last_commit": {
-    "sha": "8ea1d99",
+    "sha": "39dba27",
     "message": "generated 3D contribution profile",
-    "date": "2026-12-20"
+    "date": "2026-12-27"
    },
    "page": "projects/zhuobichen.md"
   }

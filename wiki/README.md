@@ -1,6 +1,6 @@
 # GitHub 项目 Wiki
 
-> 自动生成，每周刷新。最后更新：2026-12-21 06:44 UTC
+> 自动生成，每周刷新。最后更新：2026-12-28 07:39 UTC
 > 生成脚本：`scripts/build_wiki.py`｜机器可读数据：`_data.json`
 
 ## 总览
@@ -10,8 +10,8 @@
 | 仓库总数 | 15 |
 | 公开 / 私有 | 15 / 0 |
 | 归档 | 0 |
-| 总 Star | 285 |
-| 总 Fork | 104 |
+| 总 Star | 355 |
+| 总 Fork | 134 |
 
 ## 怎么搜
 
@@ -28,7 +28,7 @@ grep -l "visibility: private" wiki/projects/*.md
 
 | 项目 | 分类 | 可见 | 语言 | ⭐ | 🍴 | 最近推送 | 一句话 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [weflow-cli](projects/weflow-cli.md) | 微信 / 数据采集 | 公开 | Python | 282 | 104 | 2026-12-20 | 本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容） |
+| [weflow-cli](projects/weflow-cli.md) | 微信 / 数据采集 | 公开 | Python | 352 | 134 | 2026-12-27 | 本地优先的微信数据工具与 AI 接入平台：聊天记录、收藏与朋友圈、公众号日报、知… |
 | [qchat-cli](projects/qchat-cli.md) | 微信 / 数据采集 | 公开 | TypeScript | 1 | 0 | 2026-11-16 | QQ 聊天记录导出 / 消息监听 / 群管理 / QQ 空间自动化的命令行工具；… |
 | [zhaowen-apps](projects/zhaowen-apps.md) | 工具 / CLI | 公开 | Java | 1 | 0 | 2026-12-21 | 自用的 App 与桌面软件合集。目前两个 Android App：MapMate… |
 | [zhaowen-mcp](projects/zhaowen-mcp.md) | AI / Agent / 插件 | 公开 | TypeScript | 1 | 0 | 2026-12-05 | 个人自用的 MCP 服务集合（15 个）：中文平台数据（小红书 / B站 / 热… |
@@ -42,13 +42,13 @@ grep -l "visibility: private" wiki/projects/*.md
 | [zhaowen-mods](projects/zhaowen-mods.md) | AI / Agent / 插件 | 公开 | TypeScript | 0 | 0 | 2026-12-08 | 给 AI 客户端做的外挂合集（一个仓库两个市场）：Claude Code 3 个… |
 | [zhaowen-otherplugins](projects/zhaowen-otherplugins.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-12-10 | 其他 Zotero/工具类插件合集。目前包含 Collection Tags：在… |
 | [zhaowen-skill](projects/zhaowen-skill.md) | AI / Agent / 插件 | 公开 | Python | 0 | 0 | 2026-12-08 | 可复用 Skill 集合（Claude Code / Agent Skill 格… |
-| [zhuobichen](projects/zhuobichen.md) | 工具 / CLI | 公开 | JavaScript | 0 | 0 | 2026-12-20 | 👋 My GitHub profile |
+| [zhuobichen](projects/zhuobichen.md) | 工具 / CLI | 公开 | JavaScript | 0 | 0 | 2026-12-27 | 👋 My GitHub profile |
 
 ## 按分类
 
 ### 微信 / 数据采集（2）
 
-- [weflow-cli](projects/weflow-cli.md) — 本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）
+- [weflow-cli](projects/weflow-cli.md) — 本地优先的微信数据工具与 AI 接入平台：聊天记录、收藏与朋友圈、公众号日报、知识库、年度报告；CLI + 本地阅读器 + MCP
 - [qchat-cli](projects/qchat-cli.md) — QQ 聊天记录导出 / 消息监听 / 群管理 / QQ 空间自动化的命令行工具；基于 OneBot + NapCat，支持 AI 群日报与私聊机器人。
 
 ### AI / Agent / 插件（9）

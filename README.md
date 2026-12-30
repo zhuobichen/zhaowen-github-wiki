@@ -32,5 +32,5 @@ grep -l "archived: true" wiki/projects/*.md
 
 ## 更新机制
 
-`.github/workflows/weekly-wiki.yml` 每周一 09:00（Asia/Shanghai）运行，也可以在 Actions 页面手动触发。
+`.github/workflows/weekly-wiki.yml` 每周日 23:00（Asia/Shanghai）运行，也可以在 Actions 页面手动触发。
 内容没有实质变化时不写文件、也不产生提交。

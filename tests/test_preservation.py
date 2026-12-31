@@ -70,3 +70,56 @@ class PreservationTests(unittest.TestCase):
             wiki.write_if_changed(path, "replacement")
         self.assertEqual(path.read_text(), "old")
         self.assertEqual(sorted(p.name for p in self.out.iterdir()), ["README.md", "_data.json", "projects"])
+
+
+class MissingIndexTests(unittest.TestCase):
+    """输出目录没有 _data.json：归属无从判断，必须 fail-closed，不能按当前账号重写。"""
+
+    def setUp(self):
+        root = tempfile.TemporaryDirectory()
+        self.addCleanup(root.cleanup)
+        self.out = Path(root.name)
+        self.projects = self.out / "projects"
+        self.projects.mkdir()
+        self.index = self.out / "_data.json"
+
+    def build(self):
+        info = {"private": False, "name": "live", "full_name": wiki.OWNER + "/live"}
+        with patch.object(wiki, "gh", side_effect=lambda a: json.dumps([info]) if "--paginate" in a else None), \
+                patch("sys.argv", ["build", "--out", str(self.out)]):
+            wiki.main()
+
+    def test_handwritten_page_without_index_is_not_overwritten(self):
+        path = self.projects / "live.md"
+        path.write_text(
+            "# live\n\n> 上一轮/别人写的描述\n\n"
+            f"{wiki.MANUAL_BEGIN}\nKEEP 旧账号人工备注\n{wiki.MANUAL_END}\n",
+            encoding="utf-8")
+        before = path.read_bytes()
+        with self.assertRaises(SystemExit) as caught:
+            self.build()
+        # 页面一字未动，索引也没写出来，报错说清是缺 _data.json
+        self.assertEqual(path.read_bytes(), before)
+        self.assertIn("KEEP 旧账号人工备注", path.read_text(encoding="utf-8"))
+        self.assertFalse(self.index.exists())
+        self.assertIn("_data.json", str(caught.exception))
+
+    def test_page_blocked_even_when_manual_region_is_empty(self):
+        path = self.projects / "live.md"
+        path.write_text(f"{wiki.MANUAL_BEGIN}\n\n{wiki.MANUAL_END}\n", encoding="utf-8")
+        with self.assertRaises(SystemExit) as caught:
+            self.build()
+        self.assertIn("_data.json", str(caught.exception))
+        self.assertEqual(path.read_text(encoding="utf-8"),
+                         f"{wiki.MANUAL_BEGIN}\n\n{wiki.MANUAL_END}\n")
+
+    def test_empty_directory_without_index_builds_normally(self):
+        self.assertEqual(list(self.projects.iterdir()), [])
+        self.build()
+        index = json.loads(self.index.read_text(encoding="utf-8"))
+        self.assertEqual(index["owner"], wiki.OWNER)
+        self.assertEqual([row["name"] for row in index["repos"]], ["live"])
+        self.assertTrue((self.projects / "live.md").exists())
+        # 第二次跑有索引了，页面按 managed 正常接管/刷新
+        self.build()
+        self.assertIn(wiki.MANUAL_BEGIN, (self.projects / "live.md").read_text(encoding="utf-8"))

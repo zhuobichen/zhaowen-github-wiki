@@ -8,6 +8,8 @@
 
 人工区约定：项目页里 <!-- manual:begin --> ... <!-- manual:end --> 之间的内容
 由人维护，本脚本**不覆盖**（文件不存在时留空块）。
+归属约定：输出目录缺少 _data.json 时无法确认既有页面的归属，目标页已存在就
+停止并报错（fail-closed），不会按当前账号重写同名页，也不接管别人的备注。
 
 用法:
   python build_wiki.py --out ./wiki
@@ -143,10 +145,15 @@ def extract_manual(path):
 
 
 def preflight(out, owner, repos, single):
-    """Only pages listed by the previous successful build are managed."""
+    """Only pages listed by the previous successful build are managed.
+
+    归属判定（这页是不是上一次运行、同一个账号生成的）不挂在「必须存在 index」上：
+    缺少 _data.json 时 managed 为空，既有同名页一律按「来源不明」处理，宁可停下。
+    """
     index = os.path.join(out, '_data.json')
+    has_index = os.path.exists(index)
     managed = set()
-    if os.path.exists(index):
+    if has_index:
         with open(index, encoding='utf-8') as fh:
             old = json.load(fh)
         if str(old.get('owner', '')).casefold() != owner.casefold():
@@ -164,6 +171,14 @@ def preflight(out, owner, repos, single):
         if os.path.islink(path):
             sys.exit(f'项目页是符号链接，请先核对 {path}')
         manual = extract_manual(path)
+        # 不在 managed 里的既有页：不知道是谁生成的，直接覆盖会按当前账号重写它，
+        # 还可能把别人的（或上一轮的）人工备注搬进当前页面。
+        if name not in managed and os.path.exists(path):
+            if not has_index:
+                sys.exit(f'输出目录缺少 _data.json，无法确认 {path} 的归属；'
+                         '请先移走该页，或改用独立输出目录。')
+            if manual.strip():
+                sys.exit(f'页面不在上次运行的索引中且已有人工备注，请先确认归属再重试 {path}')
         if name in retired and manual.strip():
             sys.exit(f'已移出索引的页面仍有人工备注，请先迁移到安全位置再重试 {path}')
     return sorted(retired)

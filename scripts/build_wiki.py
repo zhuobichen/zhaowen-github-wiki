@@ -20,12 +20,13 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from datetime import datetime, timezone
 
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
 OWNER = 'zhuobichen'
-SELF_REPO = 'zhaowen-github-diary'          # 本 wiki 所在的仓库：给自己建页会自引用
+SELF_REPO = 'zhaowen-github-wiki'          # 本 wiki 所在的仓库：给自己建页会自引用
 WIKI_COMMIT_PREFIXES = ('docs(wiki)', 'fix(wiki)', 'docs: weekly wiki')
 MANUAL_BEGIN = '<!-- manual:begin -->'
 MANUAL_END = '<!-- manual:end -->'
@@ -59,15 +60,6 @@ def category_of(repo):
         if re.search(pat, hay):
             return cat
     return '其他'
-
-
-def fetch_repos(owner):
-    out = gh(['repo', 'list', owner, '--limit', '300', '--json',
-              'name,nameWithOwner,description,visibility,isArchived,primaryLanguage,'
-              'stargazerCount,forkCount,pushedAt,createdAt,repositoryTopics,licenseInfo,homepageUrl'])
-    if not out:
-        sys.exit('gh repo list 失败（检查 gh 登录 / GH_TOKEN）')
-    return json.loads(out)
 
 
 def _commit_row(parts):
@@ -145,7 +137,50 @@ def extract_manual(path):
     with open(path, encoding='utf-8') as fh:
         cur = fh.read()
     m = re.search(re.escape(MANUAL_BEGIN) + r'(.*?)' + re.escape(MANUAL_END), cur, re.S)
-    return m.group(1).strip('\n') if m else ''
+    if not m or cur.count(MANUAL_BEGIN) != 1 or cur.count(MANUAL_END) != 1:
+        sys.exit(f'人工备注标记缺失或不唯一，保留原文件，请检查 {path}')
+    return m.group(1).strip('\n')
+
+
+def preflight(out, owner, repos, single):
+    """Only pages listed by the previous successful build are managed."""
+    index = os.path.join(out, '_data.json')
+    managed = set()
+    if os.path.exists(index):
+        with open(index, encoding='utf-8') as fh:
+            old = json.load(fh)
+        if str(old.get('owner', '')).casefold() != owner.casefold():
+            sys.exit('输出目录属于其他账号或缺少 owner，请使用独立输出目录。')
+        managed = {row['name'] + '.md' for row in old['repos']
+                   if row.get('page') == f"projects/{row['name']}.md"}
+    folder = os.path.join(out, 'projects')
+    keep = {r['name'] + '.md' for r in repos}
+    # Intersect with real directory entries, never derive a removal path from JSON.
+    retired = set() if single else (managed & set(os.listdir(folder))) - keep
+    if any(name.casefold() in {k.casefold() for k in keep} for name in retired):
+        sys.exit('检测到仅大小写不同的重命名，请先迁移对应页面。')
+    for name in sorted(keep | retired):
+        path = os.path.join(folder, name)
+        if os.path.islink(path):
+            sys.exit(f'项目页是符号链接，请先核对 {path}')
+        manual = extract_manual(path)
+        if name in retired and manual.strip():
+            sys.exit(f'已移出索引的页面仍有人工备注，请先迁移到安全位置再重试 {path}')
+    return sorted(retired)
+
+
+def atomic_write(path, text):
+    directory = os.path.dirname(os.path.abspath(path))
+    fd, tmp = tempfile.mkstemp(dir=directory)
+    try:
+        with os.fdopen(fd, 'w', encoding='utf-8', newline='\n') as fh:
+            fh.write(text)
+        if os.path.exists(path):
+            os.chmod(tmp, os.stat(path).st_mode & 0o777)
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.unlink(tmp)
 
 
 def render_project(r, commit, excerpt, manual, lic):
@@ -277,8 +312,7 @@ def write_if_changed(path, text):
         with open(path, encoding='utf-8') as fh:
             if normalize(fh.read()) == normalize(text):
                 return False
-    with open(path, 'w', encoding='utf-8', newline='\n') as fh:
-        fh.write(text)
+    atomic_write(path, text)
     return True
 
 
@@ -303,13 +337,15 @@ def fetch_public_repos(owner):
                 i += 1
     repos = []
     for r in raw:
+        if r.get('private') is not False or r.get('visibility', 'public') != 'public':
+            continue
         if r.get('fork'):
             continue
         repos.append({
             'name': r['name'],
             'nameWithOwner': r['full_name'],
             'description': r.get('description'),
-            'visibility': 'PUBLIC' if not r.get('private') else 'PRIVATE',
+            'visibility': 'PUBLIC',
             'isArchived': r.get('archived', False),
             'primaryLanguage': {'name': r['language']} if r.get('language') else None,
             'stargazerCount': r.get('stargazers_count', 0),
@@ -329,19 +365,24 @@ def main():
     ap.add_argument('--owner', default=OWNER)
     ap.add_argument('--only', default=None, help='只生成某个仓库（调试用）')
     ap.add_argument('--public-only', action='store_true',
-                    help='只收录公开仓库（用于公开库，绝不包含私有项目）')
+                    help='保留兼容参数。本索引始终只收录公开项目。')
     ap.add_argument('--self-repo', default=SELF_REPO,
                     help='wiki 自身所在的仓库名：它不追踪自己的 pushed_at，避免自引用 churn')
     args = ap.parse_args()
 
-    repos = fetch_public_repos(args.owner) if args.public_only else fetch_repos(args.owner)
+    repos = fetch_public_repos(args.owner)
+    if not repos:
+        sys.exit('未取到公开的非 fork 仓库，保留现有索引。')
     # gh repo list 的返回顺序不稳定（实际按 pushedAt 排序，会变），
     # 不排序的话 _data.json 每次顺序都不同 —— 周更就会产生无意义的提交。
     repos = sorted(repos, key=lambda r: r['name'].lower())
     if args.only:
         repos = [r for r in repos if r['name'] == args.only]
+        if not repos:
+            sys.exit('--only 未匹配到公开的非 fork 仓库。')
 
     os.makedirs(os.path.join(args.out, 'projects'), exist_ok=True)
+    retired = preflight(args.out, args.owner, repos, args.only)
     updated = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
 
     data = []
@@ -379,17 +420,10 @@ def main():
         print(f'[{i}/{len(repos)}] {r["name"]}')
 
     if not args.only:
-        # 清理孤儿页：仓库改名/删除后，旧页面不该留在 projects/ 里
-        keep = {f'{r["name"]}.md' for r in repos}
-        removed = []
-        proj_dir = os.path.join(args.out, 'projects')
-        if os.path.isdir(proj_dir):
-            for fn in sorted(os.listdir(proj_dir)):
-                if fn.endswith('.md') and fn not in keep:
-                    os.remove(os.path.join(proj_dir, fn))
-                    removed.append(fn)
-        if removed:
-            print(f'清理孤儿页 {len(removed)} 个: ' + ', '.join(removed))
+        for name in retired:
+            os.remove(os.path.join(args.out, 'projects', name))
+        if retired:
+            print(f'清理旧索引中无备注的页面 {len(retired)} 个')
 
         # _data.json 里的 generated_at 每次都变，但它不是内容；只有 repos 真变了才重写
         data_path = os.path.join(args.out, '_data.json')
@@ -403,10 +437,10 @@ def main():
             except Exception:
                 changed = True
         if changed:
-            with open(data_path, 'w', encoding='utf-8', newline='\n') as fh:
-                json.dump({'generated_at': datetime.now(timezone.utc).isoformat(),
-                           'owner': args.owner, 'count': len(data), 'repos': data},
-                          fh, ensure_ascii=False, indent=1)
+            atomic_write(data_path, json.dumps({
+                'generated_at': datetime.now(timezone.utc).isoformat(),
+                'owner': args.owner, 'count': len(data), 'repos': data
+            }, ensure_ascii=False, indent=1))
         else:
             print('_data.json 无实质变化，跳过重写')
 

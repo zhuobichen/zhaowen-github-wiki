@@ -34,3 +34,9 @@ grep -l "archived: true" wiki/projects/*.md
 
 `.github/workflows/weekly-wiki.yml` 每周日 23:00（Asia/Shanghai）运行，也可以在 Actions 页面手动触发。
 内容没有实质变化时不写文件、也不产生提交。
+
+手动执行 `python3 scripts/build_wiki.py` 也只收录公开、非 fork 的仓库。`--public-only` 仍兼容。没有可用项目时停止，保留原索引。离线测试可运行 `python3 -m unittest discover -s tests`。
+
+### 保护人工备注
+
+刷新前检查输出目录所属账号和人工区标记。只清理上次索引登记、这次已移除且没有备注的自动页面。页面仍有备注或标记受损时会在写入前停止，请先将备注转移到合适位置。外部自建的文件不会被清理，请勿在公开目录存放私密内容。生成文件逐个替换，整个目录不具有事务性。

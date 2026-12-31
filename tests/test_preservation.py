@@ -1,0 +1,72 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from scripts import build_wiki as wiki
+
+
+class PreservationTests(unittest.TestCase):
+    def setUp(self):
+        root = tempfile.TemporaryDirectory()
+        self.addCleanup(root.cleanup)
+        self.out = Path(root.name)
+        self.projects = self.out / "projects"
+        self.projects.mkdir()
+        self.index = self.out / "_data.json"
+        self.index.write_text(json.dumps({"owner": wiki.OWNER, "repos": [
+            {"name": "old", "page": "projects/old.md"}]}), encoding="utf-8")
+
+    def build(self):
+        info = {"private": False, "name": "live", "full_name": wiki.OWNER + "/live"}
+        with patch.object(wiki, "gh", side_effect=lambda a: json.dumps([info]) if "--paginate" in a else None), \
+                patch("sys.argv", ["build", "--out", str(self.out)]):
+            wiki.main()
+
+    def test_unknown_local_page_is_not_managed(self):
+        note = self.projects / "notes.md"
+        note.write_text("local notes", encoding="utf-8")
+        self.build()
+        self.assertEqual(note.read_text(), "local notes")
+
+    def test_orphan_with_notes_stops_before_any_writes(self):
+        path = self.projects / "old.md"
+        path.write_text(f"{wiki.MANUAL_BEGIN}\nKEEP\n{wiki.MANUAL_END}", encoding="utf-8")
+        old = self.index.read_bytes()
+        with self.assertRaises(SystemExit):
+            self.build()
+        self.assertEqual(old, self.index.read_bytes())
+        self.assertIn("KEEP", path.read_text())
+        self.assertFalse((self.projects / "live.md").exists())
+
+    def test_broken_markers_never_overwrite_notes(self):
+        path = self.projects / "live.md"
+        path.write_text(wiki.MANUAL_BEGIN + "\nKEEP", encoding="utf-8")
+        with self.assertRaises(SystemExit):
+            self.build()
+        self.assertIn("KEEP", path.read_text())
+
+    def test_owner_change_cannot_reuse_existing_notes(self):
+        self.index.write_text(json.dumps({"owner": "previous-owner", "repos": []}))
+        with self.assertRaises(SystemExit):
+            self.build()
+
+    def test_generated_orphan_without_notes_can_be_removed(self):
+        old = self.projects / "old.md"
+        old.write_text(f"{wiki.MANUAL_BEGIN}\n\n{wiki.MANUAL_END}", encoding="utf-8")
+        self.build()
+        self.assertFalse(old.exists())
+        live = self.projects / "live.md"
+        live.write_text(live.read_text(encoding="utf-8").replace(
+            wiki.MANUAL_BEGIN, wiki.MANUAL_BEGIN + "\nKEEP"), encoding="utf-8")
+        self.build()
+        self.assertIn("KEEP", live.read_text(encoding="utf-8"))
+
+    def test_failed_replace_preserves_previous_version(self):
+        path = self.out / "README.md"
+        path.write_text("old")
+        with patch("os.replace", side_effect=OSError("offline failure")), self.assertRaises(OSError):
+            wiki.write_if_changed(path, "replacement")
+        self.assertEqual(path.read_text(), "old")
+        self.assertEqual(sorted(p.name for p in self.out.iterdir()), ["README.md", "_data.json", "projects"])
